@@ -279,5 +279,19 @@ document.addEventListener("keydown", (e) => { if (route !== "voter" || $("sheet"
 addEventListener("hashchange", go); small.addEventListener("change", go);
 addEventListener("online", sync); document.addEventListener("visibilitychange", () => { if (!document.hidden) sync(); }); setInterval(() => { if (!document.hidden) sync(); }, 20000);
 addEventListener("claude:export", (e) => e.detail.setRows("#view", ACTS.map((a) => ({ Étape: STAGES[stageOf(a)].city, Type: CATS[a.c], Nom: a.name, Description: a.txt, Durée: a.dur, Prix: a.price, "Mon vote": VOTES.find((v) => v[0] === me.votes[a.id])?.[2] || "", Lien: gmap(a) }))));
-go(); sync();
+/* L'hébergeur gratuit pose son badge en bas à droite. On ne le masque pas : la barre et la carte
+   remontent de sa hauteur, et redescendent si le visiteur le ferme. */
+const OURS = "header,#app,dialog,#toast";
+function clearBadge() {
+  if (document.hidden || document.querySelector("dialog:modal")) return;
+  let h = 0;
+  for (const x of [24, 70, 120]) for (let y = 3; y < 132; y += 6) {
+    const e = document.elementFromPoint(innerWidth - x, innerHeight - y);
+    if (e && e !== document.body && e !== document.documentElement && !e.closest(OURS)) h = Math.max(h, y);
+  }
+  if (h > 110) return; /* badge déplié par le visiteur : on ne bouge pas */
+  if (h) h += 10;
+  if (h + "px" !== document.documentElement.style.getPropertyValue("--lift")) document.documentElement.style.setProperty("--lift", h + "px");
+}
+go(); sync(); clearBadge(); setInterval(clearBadge, 1200); addEventListener("resize", clearBadge);
 }
