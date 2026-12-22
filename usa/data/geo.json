@@ -1,0 +1,582 @@
+{
+ "miami|Ball & Chain": [
+  25.76576,
+  -80.21981
+ ],
+ "miami|Sandwich cubain chez Sanguich": [
+  25.76541,
+  -80.22862
+ ],
+ "miami|Venetian Pool": [
+  25.74603,
+  -80.27347
+ ],
+ "miami|Pérez Art Museum": [
+  25.78487,
+  -80.18913
+ ],
+ "miami|Rubell Museum": [
+  25.79898,
+  -80.21334
+ ],
+ "miami|Mac's Club Deuce": [
+  25.78532,
+  -80.13155
+ ],
+ "miami|Lagniappe": [
+  25.80876,
+  -80.19113
+ ],
+ "miami|La Sandwicherie": [
+  25.78543,
+  -80.13156
+ ],
+ "miami|Versailles et sa ventanita": [
+  25.76482,
+  -80.25265
+ ],
+ "miami|Glaces d'Azucar": [
+  25.76577,
+  -80.21961
+ ],
+ "miami|Hors-bord Thriller": [
+  25.77883,
+  -80.18825
+ ],
+ "keys|Robert Is Here": [
+  25.44764,
+  -80.50161
+ ],
+ "keys|Alabama Jack's": [
+  25.29117,
+  -80.3777
+ ],
+ "keys|Florida Keys Brewing": [
+  24.91578,
+  -80.63751
+ ],
+ "keys|Turtle Hospital": [
+  24.70959,
+  -81.10087
+ ],
+ "keys|Pigeon Key et le vieux pont": [
+  24.70789,
+  -81.11587
+ ],
+ "keys|Green Parrot": [
+  24.55415,
+  -81.80308
+ ],
+ "keys|Blue Heaven": [
+  24.55221,
+  -81.80327
+ ],
+ "keys|Plage de Fort Zachary Taylor": [
+  24.54749,
+  -81.80839
+ ],
+ "keys|Voile et vin au coucher du soleil": [
+  24.55792,
+  -81.80671
+ ],
+ "naples|Joanie's Blue Crab Cafe": [
+  25.90131,
+  -81.29508
+ ],
+ "naples|Galerie de Clyde Butcher": [
+  25.85537,
+  -81.01918
+ ],
+ "naples|QG du Skunk Ape": [
+  25.89667,
+  -81.28339
+ ],
+ "naples|The Dock at Crayton Cove": [
+  26.13278,
+  -81.79443
+ ],
+ "naples|Jardin botanique de Naples": [
+  26.10892,
+  -81.7704
+ ],
+ "nola|Africatown et le Clotilda": [
+  30.73744,
+  -88.05845
+ ],
+ "nola|Burger chez Callaghan's, Mobile": [
+  30.68265,
+  -88.05419
+ ],
+ "nola|Musée Walter Anderson": [
+  30.41048,
+  -88.82773
+ ],
+ "nola|Barbecue à The Shed": [
+  30.44802,
+  -88.71826
+ ],
+ "nola|Déjeuner chez Dooky Chase": [
+  29.96799,
+  -90.07846
+ ],
+ "nola|Po-boy à la Parkway Bakery": [
+  29.97333,
+  -90.09065
+ ],
+ "nola|Déjeuner au Commander's Palace": [
+  29.92872,
+  -90.08425
+ ],
+ "nola|Muffuletta de Central Grocery": [
+  29.95871,
+  -90.0611
+ ],
+ "nola|Glace pilée chez Hansen's": [
+  29.91685,
+  -90.1058
+ ],
+ "nola|Soirée au Bacchanal": [
+  29.95971,
+  -90.03312
+ ],
+ "nola|Bowling et zydeco au Rock'n'Bowl": [
+  29.96063,
+  -90.11563
+ ],
+ "nola|Concert gratuit au Tipitina's": [
+  29.91721,
+  -90.1009
+ ],
+ "nola|Le jeudi au Vaughan's Lounge": [
+  29.96201,
+  -90.03418
+ ],
+ "nola|Backstreet Cultural Museum": [
+  29.96549,
+  -90.06976
+ ],
+ "nola|Sazerac House": [
+  29.9517,
+  -90.06722
+ ],
+ "bayou|Dîner cajun dansant chez Randol's": [
+  30.27826,
+  -91.91506
+ ],
+ "bayou|Boudin chez Poche's": [
+  30.31107,
+  -91.9108
+ ],
+ "bayou|Cracklins au Best Stop, Scott": [
+  30.25988,
+  -92.10817
+ ],
+ "bayou|Village de Vermilionville": [
+  30.2142,
+  -91.99567
+ ],
+ "bayou|St. Martinville et Évangéline": [
+  30.11353,
+  -91.83348
+ ],
+ "houston|Steamboat Bill's, Lake Charles": [
+  30.23747,
+  -93.22892
+ ],
+ "houston|Gator Country, Beaumont": [
+  29.93154,
+  -94.27583
+ ],
+ "houston|Buc-ee's, Baytown": [
+  29.80142,
+  -95.00018
+ ],
+ "houston|La Cistern de Buffalo Bayou": [
+  29.76211,
+  -95.37556
+ ],
+ "houston|Fajitas chez Ninfa's": [
+  29.75723,
+  -95.34257
+ ],
+ "houston|Barbecue à The Pit Room": [
+  29.73442,
+  -95.39375
+ ],
+ "houston|Crawfish & Noodles": [
+  29.70384,
+  -95.58131
+ ],
+ "houston|Cocktails à l'Anvil": [
+  29.74301,
+  -95.39677
+ ],
+ "sanantonio|Églises peintes de Schulenburg": [
+  29.71703,
+  -96.92803
+ ],
+ "sanantonio|Buc-ee's de Luling": [
+  29.65132,
+  -97.59844
+ ],
+ "sanantonio|City Market à Luling": [
+  29.68147,
+  -97.64835
+ ],
+ "sanantonio|The Esquire Tavern": [
+  29.42474,
+  -98.49212
+ ],
+ "sanantonio|Un verre au Sternewirth": [
+  29.44437,
+  -98.48106
+ ],
+ "sanantonio|Mi Tierra, au Market Square": [
+  29.42513,
+  -98.49946
+ ],
+ "sanantonio|Pullman Market": [
+  29.44071,
+  -98.4814
+ ],
+ "sanantonio|Japanese Tea Garden": [
+  29.46119,
+  -98.47517
+ ],
+ "sanantonio|Musée d'art de San Antonio": [
+  29.43721,
+  -98.4823
+ ],
+ "sanantonio|Mission Espada et son aqueduc": [
+  29.31738,
+  -98.45154
+ ],
+ "austin|Safari au Natural Bridge Ranch": [
+  29.69317,
+  -98.33516
+ ],
+ "austin|Barbecue à Lockhart": [
+  29.89011,
+  -97.671
+ ],
+ "austin|The Salt Lick à Driftwood": [
+  30.13194,
+  -98.01049
+ ],
+ "austin|LeRoy and Lewis": [
+  30.21036,
+  -97.78722
+ ],
+ "austin|Tacos chez Veracruz All Natural": [
+  30.26328,
+  -97.7444
+ ],
+ "austin|The Continental Club": [
+  30.2509,
+  -97.74911
+ ],
+ "austin|C-Boy's Heart & Soul": [
+  30.2436,
+  -97.75195
+ ],
+ "austin|The White Horse": [
+  30.26222,
+  -97.727
+ ],
+ "austin|Concert chez Antone's": [
+  30.26635,
+  -97.74065
+ ],
+ "austin|Les chauves-souris en kayak": [
+  30.25606,
+  -97.74577
+ ],
+ "austin|Pagayer sur Lady Bird Lake": [
+  30.2747,
+  -97.77663
+ ],
+ "austin|Bibliothèque présidentielle LBJ": [
+  30.28418,
+  -97.72758
+ ],
+ "austin|Blanton et la chapelle de Kelly": [
+  30.28054,
+  -97.73741
+ ],
+ "austin|Bateau avec capitaine, lac Travis": [
+  30.44097,
+  -97.91144
+ ],
+ "dallas|Round Rock Donuts": [
+  30.50955,
+  -97.67931
+ ],
+ "dallas|Surfer à Waco Surf": [
+  31.61529,
+  -97.00318
+ ],
+ "dallas|Kolaches au Czech Stop, West": [
+  31.80305,
+  -97.09919
+ ],
+ "dallas|Pecan Lodge à Deep Ellum": [
+  32.78379,
+  -96.78407
+ ],
+ "dallas|Adair's Saloon": [
+  32.7836,
+  -96.7846
+ ],
+ "dallas|Truck Yard": [
+  32.81451,
+  -96.77176
+ ],
+ "dallas|Texas Theatre et Bishop Arts": [
+  32.74317,
+  -96.82522
+ ],
+ "dallas|Southfork, le ranch de « Dallas »": [
+  33.04905,
+  -96.61179
+ ],
+ "dallas|Nasher Sculpture Center": [
+  32.78783,
+  -96.80019
+ ],
+ "dallas|Stand de tir à Grapevine": [
+  32.92054,
+  -97.07828
+ ],
+ "dallas|Goldee's Barbecue": [
+  32.62147,
+  -97.23422
+ ],
+ "dallas|Joe T. Garcia's": [
+  32.78449,
+  -97.34804
+ ],
+ "dallas|Musée d'art moderne de Fort Worth": [
+  32.74863,
+  -97.36321
+ ],
+ "dallas|La fabrique de dollars": [
+  32.90124,
+  -97.3488
+ ],
+ "dallas|À cheval depuis les Stockyards": [
+  32.78894,
+  -97.34731
+ ],
+ "dallas|White Elephant Saloon": [
+  32.78885,
+  -97.34885
+ ],
+ "miami|Stiltsville en bateau": [
+  25.72568,
+  -80.23435
+ ],
+ "miami|Café La Trova": [
+  25.76613,
+  -80.21047
+ ],
+ "miami|Kayak à Oleta River": [
+  25.92642,
+  -80.14065
+ ],
+ "keys|Keys Fisheries": [
+  24.71426,
+  -81.09285
+ ],
+ "keys|No Name Pub": [
+  24.69817,
+  -81.35123
+ ],
+ "keys|Cerfs nains et Blue Hole": [
+  24.70585,
+  -81.38073
+ ],
+ "keys|Hogfish Bar & Grill": [
+  24.56629,
+  -81.73322
+ ],
+ "naples|La plus petite poste du pays": [
+  25.90125,
+  -81.29735
+ ],
+ "naples|City Seafood": [
+  25.86678,
+  -81.3848
+ ],
+ "naples|Kayak dans les tunnels de mangrove": [
+  25.8665,
+  -81.38388
+ ],
+ "nola|Kayak sur le Bayou St. John": [
+  29.97948,
+  -90.08623
+ ],
+ "bayou|Laura Plantation": [
+  30.00814,
+  -90.72532
+ ],
+ "bayou|Oak Alley et ses chênes": [
+  30.0041,
+  -90.77631
+ ],
+ "bayou|Mike, le tigre du campus": [
+  30.41342,
+  -91.18507
+ ],
+ "houston|Monument de San Jacinto": [
+  29.74983,
+  -95.08072
+ ],
+ "houston|Montagnes russes de Kemah": [
+  29.54647,
+  -95.01723
+ ],
+ "sanantonio|Tower of the Americas": [
+  29.41908,
+  -98.48357
+ ],
+ "austin|Bateau à fond de verre, San Marcos": [
+  29.89329,
+  -97.93067
+ ],
+ "dallas|Mammouths de Waco": [
+  31.60445,
+  -97.17517
+ ],
+ "stpete|Musée Ringling et Ca’ d’Zan": [
+  27.38037,
+  -82.55953
+ ],
+ "stpete|Plage de Siesta Key": [
+  27.26724,
+  -82.55286
+ ],
+ "stpete|Tartes amish chez Yoder’s": [
+  27.32279,
+  -82.501
+ ],
+ "stpete|Poisson fumé chez Ted Peters": [
+  27.7562,
+  -82.73707
+ ],
+ "stpete|Sandwich cubain chez Bodega": [
+  27.77109,
+  -82.65055
+ ],
+ "stpete|Épicerie italienne Mazzaro’s": [
+  27.79196,
+  -82.6735
+ ],
+ "stpete|Bern’s Steak House": [
+  27.95364,
+  -82.48303
+ ],
+ "stpete|Dîner flamenco au Columbia": [
+  27.96019,
+  -82.43534
+ ],
+ "stpete|Mérou chez Frenchy’s Rockaway": [
+  27.98357,
+  -82.82786
+ ],
+ "stpete|Shuffleboard du vendredi soir": [
+  27.77525,
+  -82.64307
+ ],
+ "stpete|Cocktails au Mandarin Hide": [
+  27.77126,
+  -82.63604
+ ],
+ "stpete|Jetée de St. Pete": [
+  27.77291,
+  -82.62775
+ ],
+ "stpete|Collection Chihuly": [
+  27.77111,
+  -82.64399
+ ],
+ "crystal|Lamantins à Homosassa Springs": [
+  28.80097,
+  -82.5765
+ ],
+ "crystal|Sources de la Chassahowitzka": [
+  28.71281,
+  -82.57466
+ ],
+ "crystal|Crevettes au Freezer Tiki Bar": [
+  28.78017,
+  -82.62005
+ ],
+ "crystal|Kayak sur la Weeki Wachee": [
+  28.5443,
+  -82.62684
+ ],
+ "crystal|Taverne grecque Hellas": [
+  28.15539,
+  -82.76186
+ ],
+ "crystal|Tertres amérindiens": [
+  28.91072,
+  -82.62813
+ ],
+ "destin|Baignade à Fanning Springs": [
+  29.59099,
+  -82.93336
+ ],
+ "destin|Huîtres à Apalachicola": [
+  29.73009,
+  -84.98553
+ ],
+ "destin|Pêche du jour chez Dewey Destin": [
+  30.39604,
+  -86.51292
+ ],
+ "destin|Boshamps, sur le port": [
+  30.39091,
+  -86.49025
+ ],
+ "destin|Jazz au Red Bar": [
+  30.32945,
+  -86.16531
+ ],
+ "destin|Feu d’artifice sur le port": [
+  30.39521,
+  -86.51354
+ ],
+ "destin|Concert et bière chez AJ’s": [
+  30.39528,
+  -86.51327
+ ],
+ "destin|Coucher de soleil à Seaside": [
+  30.31959,
+  -86.13742
+ ],
+ "destin|Pêche en mer": [
+  30.39536,
+  -86.51274
+ ],
+ "destin|Sortie snorkeling en deux arrêts": [
+  30.3952,
+  -86.51359
+ ],
+ "destin|Parachute ascensionnel": [
+  30.39514,
+  -86.51381
+ ],
+ "destin|Parc aquatique Big Kahuna’s": [
+  30.3873,
+  -86.47255
+ ],
+ "destin|Musée de l’armement de l’Air Force": [
+  30.4715,
+  -86.53773
+ ],
+ "destin|Dunes de Topsail Hill": [
+  30.36914,
+  -86.27061
+ ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "usa-aout-2027",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs", "dev": "node dev.mjs", "test": "node --test" },
+  "dependencies": { "@netlify/blobs": "8.2.0" }
+}

@@ -1,0 +1,16 @@
+# Site Netlify séparé du carnet Grèce : choisir « usa » comme Base directory.
+[build]
+  publish = "site"
+  command = ""
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    cache-control = "public, max-age=604800"

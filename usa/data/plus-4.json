@@ -1,0 +1,1046 @@
+{
+ "new": [
+  {
+   "s": "sanantonio",
+   "c": "culture",
+   "top": 0,
+   "name": "Églises peintes de Schulenburg",
+   "lat": 29.7186,
+   "lng": -96.9256,
+   "addr": "2833 FM 2672, Schulenburg, TX",
+   "txt": "À High Hill, une église de campagne à l'intérieur entièrement peint, bâtie par des colons allemands et tchèques. D'autres sont tout près, à Dubina et Ammannsville.",
+   "why": "Un décor inattendu en pleine campagne, à deux pas de l'I-10.",
+   "price": "",
+   "dur": "45 min",
+   "when": "Lundi avant 16 h",
+   "route": true,
+   "q": "St. Mary Catholic Church High Hill, Schulenburg, Texas",
+   "wiki": "",
+   "src": [
+    "https://schulenburgchamber.org/visit/painted-churches/"
+   ]
+  },
+  {
+   "s": "sanantonio",
+   "c": "fun",
+   "top": 0,
+   "name": "Buc-ee's de Luling",
+   "lat": 29.649,
+   "lng": -97.5916,
+   "addr": "10070 West I-10, Luling, TX",
+   "txt": "Une station-service de près de 7 000 m² avec une centaine de pompes, un comptoir de brisket, un mur de viande séchée et des rayons entiers à l'effigie du castor.",
+   "why": "À son ouverture en 2024, la plus grande supérette du monde.",
+   "price": "Gratuit",
+   "dur": "30 min",
+   "when": "Lundi, sur la route",
+   "route": true,
+   "q": "Buc-ee's, Luling, Texas",
+   "wiki": "Buc-ee's",
+   "src": [
+    "https://buc-ees.com/locations/",
+    "https://en.wikipedia.org/wiki/Buc-ee%27s"
+   ]
+  },
+  {
+   "s": "sanantonio",
+   "c": "food",
+   "top": 1,
+   "name": "City Market à Luling",
+   "lat": 29.6806,
+   "lng": -97.6478,
+   "addr": "633 E Davis St, Luling, TX",
+   "txt": "On commande au poids dans la salle enfumée du fond, face aux fosses, puis on mange saucisse, travers de porc et brisket sur du papier boucher.",
+   "why": "Un barbecue texan resté dans son jus, à cinq minutes de l'autoroute.",
+   "price": "",
+   "dur": "1 h",
+   "when": "Lundi avant 18 h, fermé le dimanche",
+   "route": true,
+   "q": "City Market, 633 E Davis St, Luling, Texas",
+   "wiki": "",
+   "src": [
+    "https://www.gayot.com/restaurants/menu/city-market-luling-tx-78648_52au0148.html",
+    "https://www.hollyeats.com/?p=16166"
+   ]
+  },
+  {
+   "s": "sanantonio",
+   "c": "soir",
+   "top": 1,
+   "name": "The Esquire Tavern",
+   "lat": 29.4245,
+   "lng": -98.493,
+   "addr": "155 E Commerce St, San Antonio, TX",
+   "txt": "Cocktails et cuisine de bar dans une taverne de 1933. Demandez le petit balcon qui donne sur le River Walk.",
+   "why": "Plus de 30 m de comptoir en bois, le plus long du Texas selon la maison.",
+   "price": "",
+   "dur": "1 h 30",
+   "when": "Lundi soir, jusqu'à minuit",
+   "route": false,
+   "q": "The Esquire Tavern, San Antonio",
+   "wiki": "",
+   "src": [
+    "https://www.esquiretavern-sa.com/"
+   ]
+  },
+  {
+   "s": "sanantonio",
+   "c": "soir",
+   "top": 0,
+   "name": "Un verre au Sternewirth",
+   "lat": 29.4427,
+   "lng": -98.4797,
+   "addr": "136 E Grayson St, San Antonio, TX",
+   "txt": "Le bar de l'hôtel Emma, installé dans une brasserie du XIXe siècle : canapés, plafond voûté de 7,5 m et anciennes cuves transformées en alcôves.",
+   "why": "Le plus beau bar du quartier du Pearl, ouvert même sans dormir à l'hôtel.",
+   "price": "",
+   "dur": "1 h",
+   "when": "Lundi de 15 h à minuit",
+   "route": false,
+   "q": "Sternewirth, Hotel Emma, San Antonio",
+   "wiki": "",
+   "src": [
+    "https://www.thehotelemma.com/culinary/sternewirth"
+   ]
+  },
+  {
+   "s": "sanantonio",
+   "c": "food",
+   "top": 0,
+   "name": "Mi Tierra, au Market Square",
+   "lat": 29.4252,
+   "lng": -98.4997,
+   "addr": "218 Produce Row, San Antonio, TX",
+   "txt": "Enchiladas et pan dulce sous les guirlandes, avec des musiciens qui passent de table en table. Le marché mexicain est juste devant.",
+   "why": "L'institution tex-mex de la ville, tenue par la même famille depuis 1941.",
+   "price": "",
+   "dur": "1 h 30",
+   "when": "Lundi soir",
+   "route": false,
+   "q": "Mi Tierra Cafe y Panaderia, San Antonio",
+   "wiki": "",
+   "src": [
+    "https://lafamiliacortez.com/mi-tierra/"
+   ]
+  },
+  {
+   "s": "sanantonio",
+   "c": "food",
+   "top": 0,
+   "name": "Pullman Market",
+   "lat": 29.4418,
+   "lng": -98.478,
+   "addr": "221 Newell Ave, San Antonio, TX",
+   "txt": "Une grande halle au Pearl : boulangerie, burgers, huîtres, glaces, et des restaurants où l'on cuisine au feu de bois. Pratique pour un groupe qui n'arrive pas à choisir.",
+   "why": "Des produits de fermes texanes, et ouvert dès 8 h pour le petit déjeuner.",
+   "price": "",
+   "dur": "1 h",
+   "when": "Tous les jours de 8 h à 21 h",
+   "route": false,
+   "q": "Pullman Market, San Antonio",
+   "wiki": "",
+   "src": [
+    "https://www.pullmanmarket.com/"
+   ]
+  },
+  {
+   "s": "sanantonio",
+   "c": "fun",
+   "top": 0,
+   "name": "Tower of the Americas",
+   "lat": 29.419,
+   "lng": -98.4836,
+   "addr": "739 E César E. Chávez Blvd, San Antonio, TX",
+   "txt": "Un ascenseur vitré monte à la plateforme de cette tour construite pour l'exposition universelle de 1968. Vue sur l'Alamo et toute la ville.",
+   "why": "La vue la plus haute de San Antonio, encore ouverte quand on arrive tard.",
+   "price": "",
+   "dur": "1 h",
+   "when": "Lundi soir, tour ouverte jusqu'à 22 h",
+   "route": false,
+   "q": "Tower of the Americas, San Antonio",
+   "wiki": "Tower of the Americas",
+   "src": [
+    "https://toweroftheamericas.com/"
+   ]
+  },
+  {
+   "s": "sanantonio",
+   "c": "nature",
+   "top": 1,
+   "name": "Japanese Tea Garden",
+   "lat": 29.4613,
+   "lng": -98.477,
+   "addr": "3853 N St. Mary's St, San Antonio, TX",
+   "txt": "Bassins de carpes, ponts de pierre et cascade de 18 m aménagés dans une ancienne carrière. Une demi-heure suffit pour en faire le tour.",
+   "why": "Un jardin luxuriant et gratuit, encore frais à l'ouverture.",
+   "price": "Gratuit",
+   "dur": "45 min",
+   "when": "Mardi dès 7 h, ferme à 17 h",
+   "route": false,
+   "q": "Japanese Tea Garden, San Antonio",
+   "wiki": "San Antonio Japanese Tea Garden",
+   "src": [
+    "https://saparks.org/japanese-tea-garden/"
+   ]
+  },
+  {
+   "s": "sanantonio",
+   "c": "culture",
+   "top": 0,
+   "name": "Musée d'art de San Antonio",
+   "lat": 29.4374,
+   "lng": -98.4822,
+   "addr": "200 W Jones Ave, San Antonio, TX",
+   "txt": "Antiquités grecques et égyptiennes, art asiatique et grande collection latino-américaine, dans l'ancienne brasserie Lone Star au bord de la rivière.",
+   "why": "L'art populaire mexicain y est de premier plan, et les salles sont climatisées.",
+   "price": "24 $",
+   "dur": "2 h",
+   "when": "Mardi de 10 h à 19 h, fermé le lundi",
+   "route": false,
+   "q": "San Antonio Museum of Art",
+   "wiki": "San Antonio Museum of Art",
+   "src": [
+    "https://www.samuseum.org/visit"
+   ]
+  },
+  {
+   "s": "sanantonio",
+   "c": "culture",
+   "top": 0,
+   "name": "Mission Espada et son aqueduc",
+   "lat": 29.3178,
+   "lng": -98.4498,
+   "addr": "10040 Espada Rd, San Antonio, TX",
+   "txt": "La mission la plus au sud et la plus paisible : une petite chapelle, des ruines et, juste au nord, un aqueduc espagnol du XVIIIe siècle.",
+   "why": "Classée à l'Unesco comme San José, avec beaucoup moins de monde.",
+   "price": "Gratuit",
+   "dur": "1 h",
+   "when": "Mardi de 9 h à 17 h",
+   "route": false,
+   "q": "Mission Espada, San Antonio",
+   "wiki": "Mission San Francisco de la Espada",
+   "src": [
+    "https://www.nps.gov/saan/planyourvisit/hours.htm",
+    "https://www.nps.gov/saan/planyourvisit/espada.htm"
+   ]
+  },
+  {
+   "s": "austin",
+   "c": "nature",
+   "top": 0,
+   "name": "Safari au Natural Bridge Ranch",
+   "lat": 29.6885,
+   "lng": -98.364,
+   "addr": "26515 Natural Bridge Caverns Rd, San Antonio, TX",
+   "txt": "Au volant de votre voiture, vous traversez un parc de 200 hectares où zèbres, autruches et antilopes viennent manger à la fenêtre.",
+   "why": "On reste au frais dans la voiture, et les grottes sont juste à côté.",
+   "price": "environ 32 $",
+   "dur": "1 h 30",
+   "when": "Mardi dès 9 h",
+   "route": true,
+   "q": "Natural Bridge Wildlife Ranch, San Antonio",
+   "wiki": "Natural Bridge Wildlife Ranch",
+   "src": [
+    "https://www.wildliferanchtexas.com/",
+    "https://www.tourtexas.com/attractions/natural-bridge-wildlife-ranch-san-antonio-hours-admission-prices"
+   ]
+  },
+  {
+   "s": "austin",
+   "c": "eau",
+   "top": 1,
+   "name": "Bateau à fond de verre, San Marcos",
+   "lat": 29.8935,
+   "lng": -97.9303,
+   "addr": "201 San Marcos Springs Dr, San Marcos, TX",
+   "txt": "Trente minutes sur Spring Lake, au-dessus des sources qui jaillissent du fond dans une eau très claire. Tortues et poissons passent sous vos pieds.",
+   "why": "Des bateaux en service depuis les années 1950, à cinq minutes de l'I-35.",
+   "price": "13 $",
+   "dur": "1 h",
+   "when": "Mardi de 9 h 30 à 16 h, fermé le mer. 18",
+   "route": true,
+   "q": "Meadows Center Glass-Bottom Boat Tours, San Marcos, Texas",
+   "wiki": "",
+   "src": [
+    "https://www.meadowscenter.txst.edu/Education/Glass-BottomBoats"
+   ]
+  },
+  {
+   "s": "austin",
+   "c": "food",
+   "top": 1,
+   "name": "Barbecue à Lockhart",
+   "lat": 29.8905,
+   "lng": -97.6727,
+   "addr": "619 N Colorado St, Lockhart, TX",
+   "txt": "Kreuz Market sert sa viande au poids sur du papier boucher, sans sauce. Black's, son grand rival, est à quelques rues : partagez-vous une assiette dans chaque.",
+   "why": "La capitale officielle du barbecue texan, avec moins d'attente que chez Franklin.",
+   "price": "",
+   "dur": "1 h 30",
+   "when": "Mardi, dès 10 h 30",
+   "route": true,
+   "q": "Kreuz Market, Lockhart, Texas",
+   "wiki": "Kreuz Market",
+   "src": [
+    "https://www.kreuzmarket.com/",
+    "https://www.blacksbbq.com/locations/lockhart"
+   ]
+  },
+  {
+   "s": "austin",
+   "c": "food",
+   "top": 0,
+   "name": "The Salt Lick à Driftwood",
+   "lat": 30.1316,
+   "lng": -98.0131,
+   "addr": "18300 FM 1826, Driftwood, TX",
+   "txt": "Viandes grillées sur une grande fosse ronde, servies à volonté à de longues tables sous les chênes. Apportez vos boissons, ou achetez du vin au domaine voisin.",
+   "why": "Une soirée de ranch dans le Hill Country, faite pour les grandes tablées.",
+   "price": "environ 35 $",
+   "dur": "2 h",
+   "when": "Mardi ou mercredi jusqu'à 21 h",
+   "route": true,
+   "q": "The Salt Lick BBQ, Driftwood, Texas",
+   "wiki": "The Salt Lick",
+   "src": [
+    "https://www.saltlickbbq.com/driftwood",
+    "https://www.saltlickbbq.com/driftwood-menu"
+   ]
+  },
+  {
+   "s": "austin",
+   "c": "food",
+   "top": 0,
+   "name": "LeRoy and Lewis",
+   "lat": 30.2107,
+   "lng": -97.7862,
+   "addr": "5621 Emerald Forest Dr, Austin, TX",
+   "txt": "Un barbecue de nouvelle école : joue de bœuf, burger au brisket et accompagnements travaillés, dans une salle climatisée au sud de la ville.",
+   "why": "Deuxième du classement 2025 de Texas Monthly, et servi jusqu'au soir.",
+   "price": "",
+   "dur": "1 h 30",
+   "when": "Mercredi de 11 h à 21 h, fermé le mardi",
+   "route": false,
+   "q": "LeRoy and Lewis Barbecue, Austin",
+   "wiki": "",
+   "src": [
+    "https://leroyandlewisbbq.com/",
+    "https://austin.culturemap.com/news/restaurants-bars/texas-monthly-50-barbecue-2025"
+   ]
+  },
+  {
+   "s": "austin",
+   "c": "food",
+   "top": 0,
+   "name": "Tacos chez Veracruz All Natural",
+   "lat": 30.2625,
+   "lng": -97.7442,
+   "addr": "111 E Cesar Chavez St, Austin, TX",
+   "txt": "Le taco migas du petit déjeuner : œufs brouillés, chips de maïs, fromage, avocat et coriandre. Cette adresse est au pied du pont des chauves-souris.",
+   "why": "Deux sœurs parties d'un camion, devenues la référence du taco à Austin.",
+   "price": "",
+   "dur": "45 min",
+   "when": "Tous les jours de 7 h à 21 h",
+   "route": false,
+   "q": "Veracruz All Natural, Line Hotel, Austin",
+   "wiki": "",
+   "src": [
+    "https://www.veracruzallnatural.com/locations",
+    "https://theinfatuation.com/austin/reviews/veracruz-all-natural"
+   ]
+  },
+  {
+   "s": "austin",
+   "c": "soir",
+   "top": 1,
+   "name": "The Continental Club",
+   "lat": 30.251,
+   "lng": -97.7493,
+   "addr": "1315 S Congress Ave, Austin, TX",
+   "txt": "Une petite salle sombre où passent rockabilly, country et blues, souvent avec plusieurs groupes le même soir. Réservé aux plus de 21 ans.",
+   "why": "Le club historique d'Austin, ouvert en 1955 au milieu de South Congress.",
+   "price": "",
+   "dur": "2 h",
+   "when": "Mardi ou mercredi soir",
+   "route": false,
+   "q": "The Continental Club, Austin",
+   "wiki": "",
+   "src": [
+    "https://continentalclub.com/austin",
+    "https://continentalclub.com/contact"
+   ]
+  },
+  {
+   "s": "austin",
+   "c": "soir",
+   "top": 0,
+   "name": "C-Boy's Heart & Soul",
+   "lat": 30.245,
+   "lng": -97.7511,
+   "addr": "2008 S Congress Ave, Austin, TX",
+   "txt": "Soul, blues et funk dans une salle aux lumières rouges. À l'étage, le Jade Room ouvre à 21 h du mardi au samedi pour un cocktail plus calme.",
+   "why": "Le petit frère du Continental Club, à dix minutes à pied.",
+   "price": "",
+   "dur": "2 h",
+   "when": "Mardi au vendredi, 17 h à 2 h",
+   "route": false,
+   "q": "C-Boy's Heart & Soul, Austin",
+   "wiki": "",
+   "src": [
+    "https://www.cboys.com/calendar"
+   ]
+  },
+  {
+   "s": "austin",
+   "c": "soir",
+   "top": 0,
+   "name": "The White Horse",
+   "lat": 30.262,
+   "lng": -97.727,
+   "addr": "500 Comal St, Austin, TX",
+   "txt": "Un honky-tonk d'East Austin où l'on danse le two-step entre tatoués et chapeaux de cow-boy, avec un camion à tacos dans la cour. Réservé aux plus de 21 ans.",
+   "why": "Plus jeune et plus brut que le Broken Spoke, et ouvert tous les soirs.",
+   "price": "",
+   "dur": "2 h",
+   "when": "Tous les jours de 15 h à 2 h",
+   "route": false,
+   "q": "The White Horse, Austin",
+   "wiki": "",
+   "src": [
+    "https://www.thewhitehorseaustin.com/"
+   ]
+  },
+  {
+   "s": "austin",
+   "c": "soir",
+   "top": 0,
+   "name": "Concert chez Antone's",
+   "lat": 30.2664,
+   "lng": -97.7403,
+   "addr": "305 E 5th St, Austin, TX",
+   "txt": "Un concert de blues, de soul ou de rock texan dans une salle à taille humaine du centre. Billets à prendre en ligne, plus de 21 ans.",
+   "why": "Fondé en 1975, le club de blues où Stevie Ray Vaughan a fait ses armes.",
+   "price": "",
+   "dur": "3 h",
+   "when": "En soirée, programme 2027 à vérifier",
+   "route": false,
+   "q": "Antone's Nightclub, Austin",
+   "wiki": "Antone's",
+   "src": [
+    "https://antonesnightclub.com/",
+    "https://antonesnightclub.com/about/location-directions-parking/"
+   ]
+  },
+  {
+   "s": "austin",
+   "c": "eau",
+   "top": 0,
+   "name": "Les chauves-souris en kayak",
+   "lat": 30.2577,
+   "lng": -97.746,
+   "addr": "200 E Riverside Dr, Austin, TX",
+   "txt": "Deux heures de paddle ou de kayak avec un guide sur Lady Bird Lake, jusque sous le pont de Congress Avenue au moment de l'envol.",
+   "why": "On voit la colonie sortir juste au-dessus de soi, loin de la foule du pont.",
+   "price": "environ 50 $",
+   "dur": "2 h",
+   "when": "Coucher du soleil, à réserver",
+   "route": false,
+   "q": "Lone Star Kayak Tours, Austin",
+   "wiki": "Ann W. Richards Congress Avenue Bridge",
+   "src": [
+    "https://www.lonestarkayaktours.com/"
+   ]
+  },
+  {
+   "s": "austin",
+   "c": "eau",
+   "top": 0,
+   "name": "Pagayer sur Lady Bird Lake",
+   "lat": 30.2717,
+   "lng": -97.7745,
+   "addr": "2418 Stratford Dr, Austin, TX",
+   "txt": "Louez un kayak ou un paddle chez Rowing Dock, à côté de Zilker Park, et remontez jusqu'à l'eau claire de Barton Creek.",
+   "why": "Moitié prix de midi à 18 h, à deux pas de Barton Springs.",
+   "price": "dès 20 $ l'heure",
+   "dur": "1 h 30",
+   "when": "Tous les jours, dernier départ à 17 h",
+   "route": false,
+   "q": "Rowing Dock, Austin",
+   "wiki": "Lady Bird Lake",
+   "src": [
+    "https://www.rowingdock.com/"
+   ]
+  },
+  {
+   "s": "austin",
+   "c": "culture",
+   "top": 0,
+   "name": "Bibliothèque présidentielle LBJ",
+   "lat": 30.2858,
+   "lng": -97.7292,
+   "addr": "2313 Red River St, Austin, TX",
+   "txt": "Le Bureau ovale reconstitué, les appels téléphoniques de Lyndon Johnson à écouter au combiné, et les années Vietnam et droits civiques.",
+   "why": "La suite directe de l'histoire Kennedy, avant de voir Dallas.",
+   "price": "16 $",
+   "dur": "2 h",
+   "when": "Tous les jours, demi-tarif le mardi",
+   "route": false,
+   "q": "LBJ Presidential Library, Austin",
+   "wiki": "Lyndon Baines Johnson Library and Museum",
+   "src": [
+    "https://www.lbjlibrary.org/visit"
+   ]
+  },
+  {
+   "s": "austin",
+   "c": "culture",
+   "top": 0,
+   "name": "Blanton et la chapelle de Kelly",
+   "lat": 30.2809,
+   "lng": -97.7375,
+   "addr": "200 E Martin Luther King Jr Blvd, Austin, TX",
+   "txt": "Le musée d'art de l'université, et surtout « Austin », un bâtiment blanc d'Ellsworth Kelly traversé de lumière colorée par ses vitraux.",
+   "why": "La seule architecture signée Ellsworth Kelly, à voir par grand soleil.",
+   "price": "15 $",
+   "dur": "1 h 30",
+   "when": "10 h à 17 h, gratuit le mardi",
+   "route": false,
+   "q": "Blanton Museum of Art, Austin",
+   "wiki": "Blanton Museum of Art",
+   "src": [
+    "https://blantonmuseum.org/visit/",
+    "https://blantonmuseum.org/visit/faqs/"
+   ]
+  },
+  {
+   "s": "austin",
+   "c": "eau",
+   "top": 0,
+   "name": "Bateau avec capitaine, lac Travis",
+   "lat": 30.444,
+   "lng": -97.908,
+   "addr": "16107 FM 2769, Leander, TX",
+   "txt": "Trois heures sur un ponton privé avec capitaine : baignade, musique et glacière à bord. Départ de Volente, à environ 35 minutes d'Austin.",
+   "why": "L'après-midi d'été des Austinois, raisonnable une fois divisé par le groupe.",
+   "price": "dès 445 $ le bateau",
+   "dur": "demi-journée",
+   "when": "Mercredi après-midi, à réserver",
+   "route": false,
+   "q": "Keep Austin Wet, Volente Beach, Lake Travis",
+   "wiki": "Lake Travis",
+   "src": [
+    "https://keepaustinwetwatercraft.com/"
+   ]
+  },
+  {
+   "s": "dallas",
+   "c": "food",
+   "top": 0,
+   "name": "Round Rock Donuts",
+   "lat": 30.5083,
+   "lng": -97.6784,
+   "addr": "106 W Liberty Ave, Round Rock, TX",
+   "txt": "Des donuts orange, glacés et servis tièdes. À partager : le modèle Texas, de la taille d'une assiette.",
+   "why": "Une boulangerie de 1926, à deux minutes de l'I-35 en quittant Austin.",
+   "price": "1,19 $ le donut",
+   "dur": "20 min",
+   "when": "Jeudi matin",
+   "route": true,
+   "q": "Round Rock Donuts, Round Rock, Texas",
+   "wiki": "",
+   "src": [
+    "https://roundrockdonuts.com/round-rock-menu",
+    "https://roundrockdonuts.com/locations/"
+   ]
+  },
+  {
+   "s": "dallas",
+   "c": "nature",
+   "top": 1,
+   "name": "Mammouths de Waco",
+   "lat": 31.607,
+   "lng": -97.1757,
+   "addr": "6220 Steinbeck Bend Dr, Waco, TX",
+   "txt": "Une passerelle au-dessus de squelettes de mammouths laissés là où ils ont été découverts, sous un abri climatisé.",
+   "why": "Le seul troupeau de mammouths femelles et petits fossilisé du pays.",
+   "price": "7 $",
+   "dur": "1 h",
+   "when": "Tous les jours de 9 h à 17 h",
+   "route": true,
+   "q": "Waco Mammoth National Monument",
+   "wiki": "Waco Mammoth National Monument",
+   "src": [
+    "https://www.nps.gov/waco/planyourvisit/basicinfo.htm"
+   ]
+  },
+  {
+   "s": "dallas",
+   "c": "eau",
+   "top": 0,
+   "name": "Surfer à Waco Surf",
+   "lat": 31.6026,
+   "lng": -97.0287,
+   "addr": "5347 Old Mexia Rd, Waco, TX",
+   "txt": "Une heure de vagues artificielles en pleine campagne texane. La séance débutant comprend la planche en mousse et des moniteurs dans l'eau.",
+   "why": "L'une des meilleures piscines à vagues du monde, au milieu des champs.",
+   "price": "dès 129 $",
+   "dur": "2 h 30",
+   "when": "Jeudi, à réserver deux mois avant",
+   "route": true,
+   "q": "Waco Surf, Waco, Texas",
+   "wiki": "",
+   "src": [
+    "https://wacosurf.com/surf/",
+    "https://www.wacosurf.com/"
+   ]
+  },
+  {
+   "s": "dallas",
+   "c": "food",
+   "top": 0,
+   "name": "Kolaches au Czech Stop, West",
+   "lat": 31.8055,
+   "lng": -97.0976,
+   "addr": "105 N College St, West, TX",
+   "txt": "Des brioches tchèques garnies d'abricot, de pavot, de fromage ou de saucisse, sorties du four toute la journée au bord de l'I-35.",
+   "why": "L'arrêt rituel des Texans entre Austin et Dallas depuis 1983.",
+   "price": "",
+   "dur": "20 min",
+   "when": "Jeudi, sur la route",
+   "route": true,
+   "q": "Czech Stop and Little Czech Bakery, West, Texas",
+   "wiki": "",
+   "src": [
+    "https://www.czechstop.net/",
+    "https://www.czechstop.net/our-history"
+   ]
+  },
+  {
+   "s": "dallas",
+   "c": "food",
+   "top": 0,
+   "name": "Pecan Lodge à Deep Ellum",
+   "lat": 32.7839,
+   "lng": -96.7838,
+   "addr": "2702 Main St, Dallas, TX",
+   "txt": "Brisket, énorme côte de bœuf et patate douce garnie de viande effilochée, au cœur du quartier des concerts. Peut fermer plus tôt en cas de rupture.",
+   "why": "L'adresse qui a remis Dallas sur la carte du barbecue.",
+   "price": "",
+   "dur": "1 h 30",
+   "when": "Jeudi jusqu'à 20 h, vendredi 21 h",
+   "route": false,
+   "q": "Pecan Lodge, Deep Ellum, Dallas",
+   "wiki": "",
+   "src": [
+    "https://www.pecanlodge.com/"
+   ]
+  },
+  {
+   "s": "dallas",
+   "c": "soir",
+   "top": 0,
+   "name": "Adair's Saloon",
+   "lat": 32.7831,
+   "lng": -96.7843,
+   "addr": "2624 Commerce St, Dallas, TX",
+   "txt": "Country en direct dans un bar couvert de graffitis du sol au plafond : prenez un feutre et laissez votre nom. Burgers servis jusqu'à minuit.",
+   "why": "Un vrai bar country au milieu de Deep Ellum, sans mise en scène.",
+   "price": "",
+   "dur": "2 h",
+   "when": "Jeudi soir, jusqu'à minuit",
+   "route": false,
+   "q": "Adair's Saloon, Dallas",
+   "wiki": "",
+   "src": [
+    "https://www.adairssaloon.com/location"
+   ]
+  },
+  {
+   "s": "dallas",
+   "c": "soir",
+   "top": 0,
+   "name": "Truck Yard",
+   "lat": 32.8118,
+   "lng": -96.7712,
+   "addr": "5624 Sears St, Dallas, TX",
+   "txt": "Un grand jardin à bière avec camions-restaurants, tables de pique-nique, bar dans une caravane Airstream et cabane dans un arbre.",
+   "why": "Chacun mange ce qu'il veut autour d'une même table, idéal en groupe.",
+   "price": "",
+   "dur": "2 h",
+   "when": "Jeudi au dimanche, 11 h à minuit",
+   "route": false,
+   "q": "Truck Yard, Lower Greenville, Dallas",
+   "wiki": "",
+   "src": [
+    "https://truckyard.com/?p=12135",
+    "https://dallasinnovates.com/truck-yard-reopens-off-lower-greenville-after-2m-renovation/"
+   ]
+  },
+  {
+   "s": "dallas",
+   "c": "culture",
+   "top": 0,
+   "name": "Texas Theatre et Bishop Arts",
+   "lat": 32.7433,
+   "lng": -96.8259,
+   "addr": "231 W Jefferson Blvd, Dallas, TX",
+   "txt": "Un cinéma de 1931 qui projette toujours des films et possède son bar. Le quartier de Bishop Arts, ses boutiques et ses tables sont à cinq minutes.",
+   "why": "Lee Harvey Oswald a été arrêté dans cette salle le 22 novembre 1963.",
+   "price": "",
+   "dur": "2 h",
+   "when": "Soir, selon la séance",
+   "route": false,
+   "q": "Texas Theatre, Dallas",
+   "wiki": "Texas Theatre",
+   "src": [
+    "https://thetexastheatre.com/"
+   ]
+  },
+  {
+   "s": "dallas",
+   "c": "culture",
+   "top": 1,
+   "name": "Southfork, le ranch de « Dallas »",
+   "lat": 33.063,
+   "lng": -96.629,
+   "addr": "3700 Hogge Rd, Parker, TX",
+   "txt": "Visite guidée de la maison des Ewing et du domaine, avec les objets de la série. Départs toutes les heures, à 35 minutes au nord du centre.",
+   "why": "La maison du générique, celle d'une série que presque tout le monde connaît en France.",
+   "price": "30 $ + taxe",
+   "dur": "1 h 30",
+   "when": "Tous les jours de 10 h à 17 h",
+   "route": false,
+   "q": "Southfork Ranch, Parker, Texas",
+   "wiki": "Southfork Ranch",
+   "src": [
+    "https://southforkranch.com/tours/"
+   ]
+  },
+  {
+   "s": "dallas",
+   "c": "culture",
+   "top": 0,
+   "name": "Nasher Sculpture Center",
+   "lat": 32.788,
+   "lng": -96.8,
+   "addr": "2001 Flora St, Dallas, TX",
+   "txt": "Rodin, Giacometti, Calder et Serra dans un bâtiment lumineux de Renzo Piano et son jardin ombragé, au milieu des gratte-ciel.",
+   "why": "Nocturne gratuite de 18 h à minuit le troisième vendredi du mois, donc le 20 août.",
+   "price": "10 $",
+   "dur": "1 h 30",
+   "when": "Jeudi 11 h à 17 h ou vendredi soir",
+   "route": false,
+   "q": "Nasher Sculpture Center, Dallas",
+   "wiki": "Nasher Sculpture Center",
+   "src": [
+    "https://www.nashersculpturecenter.org/visit"
+   ]
+  },
+  {
+   "s": "dallas",
+   "c": "fun",
+   "top": 1,
+   "name": "Stand de tir à Grapevine",
+   "lat": 32.919,
+   "lng": -97.0783,
+   "addr": "1901 S Main St, Grapevine, TX",
+   "txt": "Location d'armes sur place après consignes de sécurité, et tir automatique le vendredi (30 $). Passeport exigé, 21 ans pour les armes de poing.",
+   "why": "Règles affichées pour les visiteurs sans visa (ESTA), et à côté de DFW.",
+   "price": "35 $ la ligne + location",
+   "dur": "1 h 30",
+   "when": "Tous les jours de 10 h à 20 h",
+   "route": false,
+   "q": "Texas Gun Experience, Grapevine, Texas",
+   "wiki": "",
+   "src": [
+    "https://texasgunexperience.com/visiting-from-out-of-town/",
+    "https://texasgunexperience.com/",
+    "https://texasgunexperience.com/contact-us/"
+   ]
+  },
+  {
+   "s": "dallas",
+   "c": "food",
+   "top": 0,
+   "name": "Goldee's Barbecue",
+   "lat": 32.6213,
+   "lng": -97.2459,
+   "addr": "4645 Dick Price Rd, Fort Worth, TX",
+   "txt": "Brisket, travers et saucisse maison en pleine campagne, au sud-est de Fort Worth. On patiente avec une chaise pliante, jusqu'à épuisement des plats.",
+   "why": "Premier du Texas en 2021 et troisième en 2025 selon Texas Monthly.",
+   "price": "42 $ la livre de brisket",
+   "dur": "2 h 30",
+   "when": "Vendredi de 11 h à 15 h, venir tôt",
+   "route": false,
+   "q": "Goldee's Barbecue, Fort Worth",
+   "wiki": "",
+   "src": [
+    "https://goldeesbbq.com/",
+    "https://fortworth.culturemap.com/news/restaurants-bars/texas-monthly-bbq-top-50"
+   ]
+  },
+  {
+   "s": "dallas",
+   "c": "food",
+   "top": 0,
+   "name": "Joe T. Garcia's",
+   "lat": 32.7868,
+   "lng": -97.3477,
+   "addr": "2201 N Commerce St, Fort Worth, TX",
+   "txt": "Fajitas, enchiladas et margaritas dans un immense patio fleuri avec fontaines, à dix minutes à pied du rodéo. Espèces uniquement.",
+   "why": "La table des grandes occasions à Fort Worth, dans la même famille depuis 1935.",
+   "price": "",
+   "dur": "1 h 30",
+   "when": "Vendredi de 11 h à 23 h",
+   "route": false,
+   "q": "Joe T. Garcia's, Fort Worth",
+   "wiki": "Joe T. Garcia's",
+   "src": [
+    "https://www.joetgarcias.com/",
+    "https://www.joetgarcias.com/menu"
+   ]
+  },
+  {
+   "s": "dallas",
+   "c": "culture",
+   "top": 0,
+   "name": "Musée d'art moderne de Fort Worth",
+   "lat": 32.7494,
+   "lng": -97.3631,
+   "addr": "3200 Darnell St, Fort Worth, TX",
+   "txt": "Warhol, Rothko et Kiefer dans des pavillons de verre de Tadao Ando, posés sur un bassin. Le musée Kimbell est juste en face.",
+   "why": "Gratuit le vendredi, le jour où vous êtes à Fort Worth.",
+   "price": "Gratuit le vendredi",
+   "dur": "1 h 30",
+   "when": "Vendredi de 10 h à 20 h",
+   "route": false,
+   "q": "Modern Art Museum of Fort Worth",
+   "wiki": "Modern Art Museum of Fort Worth",
+   "src": [
+    "https://www.themodern.org/visit"
+   ]
+  },
+  {
+   "s": "dallas",
+   "c": "culture",
+   "top": 0,
+   "name": "La fabrique de dollars",
+   "lat": 32.9035,
+   "lng": -97.3475,
+   "addr": "9100 Blue Mound Rd, Fort Worth, TX",
+   "txt": "Depuis une passerelle au-dessus des ateliers, vous voyez imprimer et découper de vrais billets. Contrôle de sécurité à l'entrée.",
+   "why": "L'un des deux seuls endroits du pays où l'on imprime les dollars.",
+   "price": "Gratuit",
+   "dur": "1 h 30",
+   "when": "Vendredi dès 8 h 30, dernière visite 14 h 30",
+   "route": false,
+   "q": "Bureau of Engraving and Printing, Fort Worth",
+   "wiki": "",
+   "src": [
+    "https://www.bep.gov/visitor-centers/fort-worth-tx-tour-and-visitor-center"
+   ]
+  },
+  {
+   "s": "dallas",
+   "c": "fun",
+   "top": 0,
+   "name": "À cheval depuis les Stockyards",
+   "lat": 32.789,
+   "lng": -97.3455,
+   "addr": "157 E Exchange Ave, Fort Worth, TX",
+   "txt": "Quarante-cinq minutes en selle avec un guide sur l'ancien chemin du bétail, vers la rivière Trinity. Accessible aux débutants, dès 8 ans.",
+   "why": "On monte à cheval là où passaient les troupeaux de la piste Chisholm.",
+   "price": "75 $",
+   "dur": "1 h",
+   "when": "Vendredi de 10 h 30 à 17 h",
+   "route": false,
+   "q": "Stockyards Stables Horseback Riding, Fort Worth",
+   "wiki": "",
+   "src": [
+    "https://fortworthstockyards.com/attractions/stockyard/"
+   ]
+  },
+  {
+   "s": "dallas",
+   "c": "soir",
+   "top": 0,
+   "name": "White Elephant Saloon",
+   "lat": 32.7887,
+   "lng": -97.3489,
+   "addr": "106 E Exchange Ave, Fort Worth, TX",
+   "txt": "Bière et country en direct tous les soirs sous un plafond tapissé de chapeaux de cow-boy. Plus de 21 ans après 19 h.",
+   "why": "Le saloon des Stockyards, à taille humaine face au géant Billy Bob's.",
+   "price": "",
+   "dur": "1 h 30",
+   "when": "Vendredi de 11 h à 2 h",
+   "route": false,
+   "q": "White Elephant Saloon, Fort Worth",
+   "wiki": "",
+   "src": [
+    "https://www.whiteelephantsaloon.com/hours-location/"
+   ]
+  }
+ ],
+ "existing": [
+  {
+   "name": "Fort Alamo",
+   "c": "culture",
+   "why": "Le siège de 1836, dont le souvenir a fondé l'identité du Texas.",
+   "dur": "1 h 30",
+   "when": "Mardi dès 9 h, avant la chaleur"
+  },
+  {
+   "name": "River Walk",
+   "c": "soir",
+   "why": "Les quais sont sous les arbres, plus frais que la rue, et bordés de terrasses.",
+   "dur": "2 h",
+   "when": "Lundi soir"
+  },
+  {
+   "name": "Quartier du Pearl",
+   "c": "food",
+   "why": "Les meilleures tables de la ville tiennent dans quelques rues piétonnes.",
+   "dur": "2 h",
+   "when": "Lundi soir ou mardi matin"
+  },
+  {
+   "name": "Mission San José",
+   "c": "culture",
+   "why": "La seule mission dont on voit encore l'enceinte complète, avec logements et moulin.",
+   "dur": "1 h",
+   "when": "Mardi de 9 h à 17 h"
+  },
+  {
+   "name": "Natural Bridge Caverns",
+   "c": "nature",
+   "why": "De vastes salles souterraines, sur la route entre San Antonio et New Braunfels.",
+   "dur": "2 h",
+   "when": "Mardi en fin de matinée"
+  },
+  {
+   "name": "Rivière en bouée à New Braunfels",
+   "c": "eau",
+   "why": "L'eau vient de sources et reste fraîche, même par 38 °C.",
+   "dur": "demi-journée",
+   "when": "Mardi à la mi-journée"
+  },
+  {
+   "name": "Gruene Hall",
+   "c": "soir",
+   "why": "Une salle de 1878 quasi intacte, avec des concerts gratuits certains soirs.",
+   "dur": "1 h",
+   "when": "Mardi, avant ou après la bouée"
+  },
+  {
+   "name": "Barton Springs",
+   "c": "eau",
+   "why": "Une eau de source à 20 °C toute l'année, et des pelouses pour s'étendre.",
+   "dur": "2 h",
+   "when": "Mercredi matin"
+  },
+  {
+   "name": "Chauves-souris de Congress Avenue",
+   "c": "nature",
+   "why": "La plus grande colonie urbaine d'Amérique du Nord, à son maximum en août.",
+   "dur": "1 h 30",
+   "when": "Coucher du soleil"
+  },
+  {
+   "name": "Barbecue chez Franklin",
+   "c": "food",
+   "why": "Le brisket qui a rendu le barbecue d'Austin célèbre dans le monde entier.",
+   "dur": "2 à 4 h",
+   "when": "Mercredi, arriver vers 9 h"
+  },
+  {
+   "name": "Capitole du Texas",
+   "c": "culture",
+   "why": "Une coupole de granit rose, gratuite et climatisée aux heures chaudes.",
+   "dur": "1 h",
+   "when": "Mercredi après-midi"
+  },
+  {
+   "name": "South Congress",
+   "c": "fun",
+   "why": "L'endroit où acheter ses bottes de cow-boy avant le rodéo de vendredi.",
+   "dur": "2 h",
+   "when": "Fin d'après-midi"
+  },
+  {
+   "name": "Broken Spoke",
+   "c": "soir",
+   "why": "On apprend le two-step à 20 h et on danse avec les habitués à 21 h.",
+   "dur": "3 h",
+   "when": "Mercredi à 20 h"
+  },
+  {
+   "name": "Waco, les Silos Magnolia",
+   "c": "food",
+   "why": "Une pause facile en groupe : chacun choisit son camion, à mi-chemin de Dallas.",
+   "dur": "1 h",
+   "when": "Jeudi midi"
+  },
+  {
+   "name": "Musée du Sixth Floor",
+   "c": "culture",
+   "why": "On se tient à la fenêtre voisine de celle du tireur, au-dessus de Dealey Plaza.",
+   "dur": "2 h",
+   "when": "Jeudi, dernière entrée à 16 h 15"
+  },
+  {
+   "name": "Deep Ellum",
+   "c": "soir",
+   "why": "Le quartier où le blues texan est né, avec des concerts presque chaque soir.",
+   "dur": "3 h",
+   "when": "Jeudi soir"
+  },
+  {
+   "name": "Stade des Cowboys",
+   "c": "fun",
+   "why": "On marche sur la pelouse d'un des plus grands stades couverts du monde.",
+   "dur": "1 h 30",
+   "when": "Vendredi matin"
+  },
+  {
+   "name": "Match des Rangers",
+   "c": "fun",
+   "why": "Un match de baseball au frais, sous un toit fermé quand il fait 38 °C.",
+   "dur": "3 h",
+   "when": "Jeudi ou vendredi soir"
+  },
+  {
+   "name": "Longhorns aux Stockyards",
+   "c": "fun",
+   "why": "Le seul défilé de longhorns organisé chaque jour dans une rue du pays.",
+   "dur": "1 h",
+   "when": "Vendredi à 11 h 30"
+  },
+  {
+   "name": "Rodéo au Cowtown Coliseum",
+   "c": "fun",
+   "why": "Taureaux, lasso et chevaux dans l'arène de 1908 du premier rodéo en salle.",
+   "dur": "2 h",
+   "when": "Vendredi à 19 h 30"
+  },
+  {
+   "name": "Billy Bob's Texas",
+   "c": "soir",
+   "why": "De vrais taureaux montés dans la salle le vendredi à 20 h et 21 h, pour 8 $.",
+   "dur": "3 h",
+   "when": "Vendredi soir"
+  },
+  {
+   "name": "Reunion Tower",
+   "c": "fun",
+   "why": "Une vue à 360 degrés, à deux pas de Dealey Plaza.",
+   "dur": "1 h",
+   "when": "Coucher du soleil"
+  },
+  {
+   "name": "Musée Kimbell",
+   "c": "culture",
+   "why": "Le chef-d'œuvre de Louis Kahn, avec le seul tableau de Michel-Ange exposé en Amérique.",
+   "dur": "1 h 30",
+   "when": "Vendredi de midi à 20 h"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "drop": [
+  "nola-jean-lafitte-barataria"
+ ],
+ "set": {
+  "houston-space-center-houston": {
+   "price": "30 à 40 $"
+  },
+  "bayou-marais-de-l-atchafalaya": {
+   "price": "39 à 75 $",
+   "txt": "Le plus grand marais du pays, au départ d'Henderson : airboat rapide ou bateau lent, plus calme et moins cher."
+  },
+  "bayou-whitney-plantation": {
+   "q": "Whitney Plantation, Wallace, Louisiana"
+  },
+  "bayou-bal-cajun-a-la-poussiere": {
+   "q": "La Poussiere, 1215 Grand Point Hwy, Breaux Bridge, Louisiana"
+  },
+  "dallas-musee-du-sixth-floor": {
+   "price": "24 $ en ligne",
+   "txt": "L'assassinat de Kennedy, raconté depuis l'étage d'où sont partis les tirs. Du mercredi au dimanche, dernière entrée à 16 h 15."
+  },
+  "dallas-billy-bob-s-texas": {
+   "txt": "Le plus grand honky-tonk du monde : concerts, piste de danse et vrais taureaux montés, le vendredi à 20 h et 21 h."
+  },
+  "destin-crab-island": {
+   "txt": "Un banc de sable dans la baie, juste derrière la passe : on jette l'ancre avec de l'eau à la taille. Ponton à louer."
+  },
+  "destin-wakulla-springs": {
+   "top": 0,
+   "txt": "Source géante et tour en bateau parmi les alligators. La zone de baignade était fermée fin 2026 après une tempête : à vérifier avant d'y aller."
+  },
+  "stpete-match-de-baseball-des-rays": {
+   "price": "À vérifier"
+  }
+ },
+ "top": [
+  "Quartier Art déco",
+  "Wynwood Walls",
+  "Little Havana",
+  "Ball & Chain",
+  "Dry Tortugas",
+  "Bahia Honda",
+  "Snorkeling à John Pennekamp",
+  "Turtle Hospital",
+  "Big Cypress",
+  "Airboat à Everglades City",
+  "Joanie's Blue Crab Cafe",
+  "Musée Dalí",
+  "Fort De Soto",
+  "Musée Ringling et Ca' d'Zan",
+  "Busch Gardens",
+  "Sirènes de Weeki Wachee",
+  "Kayak à Three Sisters Springs",
+  "Lamantins à Homosassa Springs",
+  "Crab Island",
+  "Grayton Beach",
+  "Pêche en mer",
+  "French Quarter",
+  "Jazz sur Frenchmen Street",
+  "Musée de la Seconde Guerre mondiale",
+  "City Park",
+  "Soirée au Bacchanal",
+  "Whitney Plantation",
+  "Marais de l'Atchafalaya",
+  "Bal cajun à La Poussière",
+  "Space Center Houston",
+  "Skyspace de James Turrell",
+  "Fajitas chez Ninfa's",
+  "River Walk",
+  "Fort Alamo",
+  "City Market à Luling",
+  "Barton Springs",
+  "Chauves-souris de Congress Avenue",
+  "Barbecue chez Franklin",
+  "Broken Spoke",
+  "Rodéo au Cowtown Coliseum",
+  "Longhorns aux Stockyards",
+  "Musée du Sixth Floor",
+  "Billy Bob's Texas"
+ ]
+}

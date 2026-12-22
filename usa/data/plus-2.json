@@ -1,0 +1,860 @@
+{
+ "new": [
+  {
+   "s": "stpete",
+   "c": "culture",
+   "top": 1,
+   "name": "Musée Ringling et Ca’ d’Zan",
+   "lat": 27.3823,
+   "lng": -82.56,
+   "addr": "5401 Bay Shore Rd, Sarasota, FL",
+   "txt": "Le domaine du roi du cirque : peinture baroque, musée du cirque et palais vénitien au bord de la baie. Le billet à 48 $ comprend le rez-de-chaussée du palais.",
+   "why": "Rubens, chars de parade et palais de 1926 dans un même parc, à mi-route de St. Pete",
+   "price": "33 à 48 $",
+   "dur": "2 à 3 h",
+   "when": "Vendredi, de 10 h à 17 h",
+   "route": true,
+   "q": "The Ringling, Sarasota",
+   "wiki": "John and Mable Ringling Museum of Art",
+   "src": [
+    "https://www.ringling.org/visit/",
+    "https://www.ringling.org/visit/tickets/"
+   ]
+  },
+  {
+   "s": "stpete",
+   "c": "eau",
+   "top": 0,
+   "name": "Plage de Siesta Key",
+   "lat": 27.2664,
+   "lng": -82.5525,
+   "addr": "948 Beach Rd, Sarasota, FL",
+   "txt": "Une baignade sur la route, avec un grand parking public. Compter une demi-heure de détour aller-retour depuis l’autoroute.",
+   "why": "Classée meilleure plage du pays en 2026 par U.S. News, sable de quartz très fin",
+   "price": "Gratuit",
+   "dur": "1 à 2 h",
+   "when": "Vendredi, tôt ou vers midi",
+   "route": true,
+   "q": "Siesta Beach, Siesta Key",
+   "wiki": "Siesta Key, Florida",
+   "src": [
+    "https://www.visitsarasota.com/beaches/siesta-key-beach"
+   ]
+  },
+  {
+   "s": "stpete",
+   "c": "food",
+   "top": 0,
+   "name": "Tartes amish chez Yoder’s",
+   "lat": 27.323,
+   "lng": -82.503,
+   "addr": "3434 Bahia Vista St, Sarasota, FL",
+   "txt": "Cantine du quartier amish de Sarasota : plats de ferme et tartes faites chaque jour. Service du midi à partir de 11 h, fermé le dimanche.",
+   "why": "Une communauté amish en pleine Floride, et des tartes maison en dessert",
+   "price": "",
+   "dur": "1 h",
+   "when": "Vendredi midi",
+   "route": true,
+   "q": "Yoder’s Restaurant, Sarasota",
+   "wiki": "",
+   "src": [
+    "http://www.yodersrestaurant.com/"
+   ]
+  },
+  {
+   "s": "stpete",
+   "c": "food",
+   "top": 1,
+   "name": "Poisson fumé chez Ted Peters",
+   "lat": 27.7562,
+   "lng": -82.7371,
+   "addr": "1350 Pasadena Ave S, South Pasadena, FL",
+   "txt": "Mulet, mahi ou saumon fumés au chêne rouge, servis sur des tables en bois avec une salade de pommes de terre. Prévoir un peu d’espèces.",
+   "why": "Le même fumoir depuis 1951, sur la route entre la ville et les plages",
+   "price": "",
+   "dur": "1 h",
+   "when": "Vendredi ou samedi, avant 19 h 30",
+   "route": false,
+   "q": "Ted Peters Famous Smoked Fish",
+   "wiki": "Ted Peters Famous Smoked Fish",
+   "src": [
+    "https://www.tedpetersfish.com/",
+    "https://unearththevoyage.com/this-legendary-florida-spot-has-been-serving-smoked-fish-for-generations/"
+   ]
+  },
+  {
+   "s": "stpete",
+   "c": "food",
+   "top": 0,
+   "name": "Sandwich cubain chez Bodega",
+   "lat": 27.7711,
+   "lng": -82.65,
+   "addr": "1180 Central Ave, St. Petersburg, FL",
+   "txt": "On commande au comptoir un cubain ou une assiette de porc au mojo avec riz, haricots noirs et bananes plantains.",
+   "why": "Porc mariné maison et rôti 12 heures, ouvert jusqu’à 23 h le week-end",
+   "price": "",
+   "dur": "45 min",
+   "when": "Midi, ou avant les bars",
+   "route": false,
+   "q": "Bodega on Central, St. Petersburg",
+   "wiki": "",
+   "src": [
+    "https://www.visitstpeteclearwater.com/article/best-restaurants-st-pete-clearwater",
+    "https://www.tampabay28.com/lifestyle/taste-and-see/try-latin-street-food-at-bodega-on-central-in-downtown-st-pete"
+   ]
+  },
+  {
+   "s": "stpete",
+   "c": "food",
+   "top": 0,
+   "name": "Épicerie italienne Mazzaro’s",
+   "lat": 27.792,
+   "lng": -82.6735,
+   "addr": "2909 22nd Ave N, St. Petersburg, FL",
+   "txt": "Un marché italien géant : pain, plus de 300 fromages, sandwichs et café torréfié sur place. De quoi composer le pique-nique pour Fort De Soto.",
+   "why": "Le pique-nique de plage des habitants, bien meilleur que le supermarché",
+   "price": "",
+   "dur": "45 min",
+   "when": "Samedi matin, jusqu’à 14 h 30",
+   "route": false,
+   "q": "Mazzaro’s Italian Market, St. Petersburg",
+   "wiki": "",
+   "src": [
+    "https://www.mazzarosmarket.com/"
+   ]
+  },
+  {
+   "s": "stpete",
+   "c": "food",
+   "top": 0,
+   "name": "Bern’s Steak House",
+   "lat": 27.9313,
+   "lng": -82.483,
+   "addr": "1208 S Howard Ave, Tampa, FL",
+   "txt": "Dîner de viande maturée dans une institution de Tampa, puis dessert dans une salle à part, à l’étage. Réservation et tenue soignée.",
+   "why": "Plus d’un demi-million de bouteilles, l’une des plus grandes caves de restaurant au monde",
+   "price": "",
+   "dur": "3 h",
+   "when": "Vendredi ou samedi soir, dès 17 h",
+   "route": false,
+   "q": "Bern’s Steak House, Tampa",
+   "wiki": "Bern's Steak House",
+   "src": [
+    "https://bernssteakhouse.com/"
+   ]
+  },
+  {
+   "s": "stpete",
+   "c": "soir",
+   "top": 0,
+   "name": "Dîner flamenco au Columbia",
+   "lat": 27.9602,
+   "lng": -82.4353,
+   "addr": "2117 E 7th Ave, Tampa, FL",
+   "txt": "Cuisine hispano-cubaine et spectacle de flamenco à Ybor City. Deux séances le vendredi et le samedi, à 19 h et 21 h 30. Réservation obligatoire.",
+   "why": "Une maison de 1905 aux salles couvertes d’azulejos, et 10 $ seulement pour le spectacle",
+   "price": "10 $ + dîner",
+   "dur": "2 h 30",
+   "when": "Vendredi ou samedi soir",
+   "route": false,
+   "q": "Columbia Restaurant, Ybor City",
+   "wiki": "Columbia Restaurant",
+   "src": [
+    "https://www.columbiarestaurant.com/flamenco-show-ybor-city",
+    "https://www.columbiarestaurant.com/ybor-city-tampa"
+   ]
+  },
+  {
+   "s": "stpete",
+   "c": "food",
+   "top": 0,
+   "name": "Mérou chez Frenchy’s Rockaway",
+   "lat": 27.986,
+   "lng": -82.829,
+   "addr": "7 Rockaway St, Clearwater, FL",
+   "txt": "Sandwich au mérou en terrasse, directement sur le sable de Clearwater Beach, avec des musiciens tous les jours.",
+   "why": "Le sandwich au mérou est le plat de cette côte, et on le mange face au golfe",
+   "price": "",
+   "dur": "1 h 30",
+   "when": "Samedi, au coucher du soleil",
+   "route": false,
+   "q": "Frenchy’s Rockaway Grill, Clearwater Beach",
+   "wiki": "",
+   "src": [
+    "https://frenchysonline.com/frenchys-rockaway-grill/"
+   ]
+  },
+  {
+   "s": "stpete",
+   "c": "soir",
+   "top": 1,
+   "name": "Shuffleboard du vendredi soir",
+   "lat": 27.7762,
+   "lng": -82.6437,
+   "addr": "559 Mirror Lake Dr N, St. Petersburg, FL",
+   "txt": "Le club historique ouvre ses pistes au public le vendredi, de 19 h à 22 h. On pousse des palets avec une longue canne, et tout le monde peut jouer.",
+   "why": "Ça tombe le soir de l’arrivée, et c’est l’apéro préféré des habitants",
+   "price": "10 $",
+   "dur": "2 h",
+   "when": "Vendredi, de 19 h à 22 h",
+   "route": false,
+   "q": "St. Petersburg Shuffleboard Club",
+   "wiki": "",
+   "src": [
+    "https://www.stpeteshuffle.com/"
+   ]
+  },
+  {
+   "s": "stpete",
+   "c": "soir",
+   "top": 0,
+   "name": "Cocktails au Mandarin Hide",
+   "lat": 27.7713,
+   "lng": -82.636,
+   "addr": "231 Central Ave, St. Petersburg, FL",
+   "txt": "Bar à cocktails façon années 1920, au milieu des bars de Central Avenue. Ouvert jusqu’à 3 h du matin.",
+   "why": "Le bon départ pour une tournée à pied sur Central Avenue",
+   "price": "",
+   "dur": "1 à 2 h",
+   "when": "Vendredi ou samedi soir",
+   "route": false,
+   "q": "The Mandarin Hide, St. Petersburg",
+   "wiki": "",
+   "src": [
+    "https://www.mandarinhide.com/"
+   ]
+  },
+  {
+   "s": "stpete",
+   "c": "fun",
+   "top": 0,
+   "name": "Match de baseball des Rays",
+   "lat": 27.7683,
+   "lng": -82.6534,
+   "addr": "1 Tropicana Dr, St. Petersburg, FL",
+   "txt": "Les Rays reçoivent Seattle du 6 au 8 août, dans un stade couvert et climatisé. À confirmer : un conflit social bloque la ligue depuis décembre 2026.",
+   "why": "Une vraie soirée américaine, à l’abri des orages d’août",
+   "price": "",
+   "dur": "3 h",
+   "when": "Vendredi ou samedi, horaire à confirmer",
+   "route": false,
+   "q": "Tropicana Field, St. Petersburg",
+   "wiki": "Tropicana Field",
+   "src": [
+    "https://sportsbrackets.net/2026/06/04/2027-tampa-bay-rays-schedule/",
+    "https://www.mlb.com/press-release/rays-announce-2027-regular-season-schedule",
+    "https://en.wikipedia.org/wiki/2027_Major_League_Baseball_season"
+   ]
+  },
+  {
+   "s": "stpete",
+   "c": "eau",
+   "top": 0,
+   "name": "Île d’Egmont Key en ferry",
+   "lat": 27.6175,
+   "lng": -82.7265,
+   "addr": "Fort De Soto Park, 3500 Pinellas Bayway S, Tierra Verde, FL",
+   "txt": "Traversée depuis Fort De Soto, puis trois heures sur une île sans voiture : phare, tortues terrestres et ruines d’un fort. Masque et tuba à louer en plus.",
+   "why": "On nage au-dessus d’un fort de 1898 en partie englouti par la mer",
+   "price": "45 $ + parking",
+   "dur": "5 h",
+   "when": "Samedi, départ à 9 h ou 11 h",
+   "route": false,
+   "q": "Egmont Key Ferry, Fort De Soto",
+   "wiki": "Egmont Key State Park and National Wildlife Refuge",
+   "src": [
+    "https://www.hubbardsmarina.com/egmont-key/"
+   ]
+  },
+  {
+   "s": "stpete",
+   "c": "culture",
+   "top": 0,
+   "name": "Jetée de St. Pete",
+   "lat": 27.7738,
+   "lng": -82.6222,
+   "addr": "800 2nd Ave NE, St. Petersburg, FL",
+   "txt": "Une promenade sur la baie avec une petite plage, des œuvres en plein air et un bar sur le toit, Pier Teaki, à l’extrémité.",
+   "why": "La meilleure vue sur la ville au coucher du soleil, à pied depuis le centre",
+   "price": "Gratuit",
+   "dur": "1 à 2 h",
+   "when": "Fin de journée, jusqu’à 23 h",
+   "route": false,
+   "q": "St. Pete Pier",
+   "wiki": "St. Petersburg Pier",
+   "src": [
+    "https://stpetepier.org/faq/"
+   ]
+  },
+  {
+   "s": "stpete",
+   "c": "culture",
+   "top": 0,
+   "name": "Collection Chihuly",
+   "lat": 27.7711,
+   "lng": -82.6435,
+   "addr": "720 Central Ave, St. Petersburg, FL",
+   "txt": "Des lustres et des jardins de verre soufflé géants, dans un bâtiment conçu pour eux. En semaine et le samedi, fermeture à 17 h.",
+   "why": "Une heure au frais, en plein centre, idéale pendant l’orage de l’après-midi",
+   "price": "22 $",
+   "dur": "1 h",
+   "when": "Après-midi, avant 17 h",
+   "route": false,
+   "q": "Chihuly Collection, St. Petersburg",
+   "wiki": "",
+   "src": [
+    "https://www.moreanartscenter.org/chihuly/"
+   ]
+  },
+  {
+   "s": "crystal",
+   "c": "nature",
+   "top": 1,
+   "name": "Lamantins à Homosassa Springs",
+   "lat": 28.801,
+   "lng": -82.5765,
+   "addr": "4150 S Suncoast Blvd, Homosassa, FL",
+   "txt": "Un parc de faune de Floride autour d’une source : lamantins soignés sur place, panthères, ours et alligators, le long d’une passerelle ombragée.",
+   "why": "Des lamantins à voir même en août, quand les sauvages se font rares dans les sources",
+   "price": "13 $",
+   "dur": "2 h",
+   "when": "Dimanche, billetterie jusqu’à 16 h 45",
+   "route": true,
+   "q": "Homosassa Springs Wildlife State Park",
+   "wiki": "Ellie Schiller Homosassa Springs Wildlife State Park",
+   "src": [
+    "https://snorkelwithmanatees.com/blog/homosassa-springs-state-park-guide/",
+    "https://floridaspringsfinder.com/springs/homosassa-springs/"
+   ]
+  },
+  {
+   "s": "crystal",
+   "c": "eau",
+   "top": 1,
+   "name": "Sources de la Chassahowitzka",
+   "lat": 28.715,
+   "lng": -82.577,
+   "addr": "8544 W Miss Maggie Dr, Homosassa, FL",
+   "txt": "Kayak transparent guidé jusqu’à Seven Sisters, des trous d’eau bleue reliés entre eux où l’on nage. Il existe aussi une sortie de nuit avec des LED.",
+   "why": "Plus sauvage que Crystal River. La sortie du soir évite la foule du dimanche",
+   "price": "79 $ + parking 10 $",
+   "dur": "2 h 30 à 3 h",
+   "when": "Dimanche en fin de journée",
+   "route": true,
+   "q": "Seven Sisters Springs, Chassahowitzka",
+   "wiki": "Chassahowitzka River",
+   "src": [
+    "https://getupandgokayaking.com/locations/florida/the-chaz",
+    "https://getupandgokayaking.com/locations/florida/the-chaz/chassahowitzka-river-tour"
+   ]
+  },
+  {
+   "s": "crystal",
+   "c": "food",
+   "top": 1,
+   "name": "Crevettes au Freezer Tiki Bar",
+   "lat": 28.7802,
+   "lng": -82.6201,
+   "addr": "5590 S Boulevard Dr, Homosassa, FL",
+   "txt": "Crevettes à la vapeur vendues au poids et bière pression, sous un toit de paille au bord de l’eau. On commande au bar, en espèces uniquement.",
+   "why": "Citée en premier dans le guide des bonnes tables de l’office de tourisme local",
+   "price": "environ 22 $ les 900 g",
+   "dur": "1 h 30",
+   "when": "Dimanche, jusqu’à 21 h",
+   "route": true,
+   "q": "The Freezer Tiki Bar, Homosassa",
+   "wiki": "",
+   "src": [
+    "https://unearththevoyage.com/florida-homosassa-the-freezer-tiki-bar-stone-crab-waterside-seafood-local-favorite/",
+    "https://www.discovercrystalriverfl.com/blog/foodie-favorites-a-locals-guide/"
+   ]
+  },
+  {
+   "s": "crystal",
+   "c": "eau",
+   "top": 0,
+   "name": "Kayak sur la Weeki Wachee",
+   "lat": 28.5443,
+   "lng": -82.6268,
+   "addr": "8092 Marys Fish Camp Rd, Weeki Wachee, FL",
+   "txt": "Deux heures en kayak transparent avec un guide, sur la rivière qui sort de la source des sirènes. Fond de sable blanc et eau très claire.",
+   "why": "La suite logique du spectacle des sirènes, à un quart d’heure du parc",
+   "price": "dès 49,50 $",
+   "dur": "2 h",
+   "when": "Dimanche après-midi",
+   "route": true,
+   "q": "Get Up and Go Kayaking Weeki Wachee",
+   "wiki": "Weeki Wachee River",
+   "src": [
+    "https://getupandgokayaking.com/weeki-wachee/"
+   ]
+  },
+  {
+   "s": "crystal",
+   "c": "food",
+   "top": 0,
+   "name": "Taverne grecque Hellas",
+   "lat": 28.1554,
+   "lng": -82.7619,
+   "addr": "785 Dodecanese Blvd, Tarpon Springs, FL",
+   "txt": "Poulpe grillé, saganaki flambé et baklava face aux bateaux des pêcheurs d’éponges. Pâtisserie attenante, ouverte dès 9 h.",
+   "why": "Tarpon Springs compte la plus forte proportion de Grecs du pays, et ça se goûte",
+   "price": "",
+   "dur": "1 h 30",
+   "when": "Dimanche, dès 11 h",
+   "route": true,
+   "q": "Hellas Restaurant & Bakery, Tarpon Springs",
+   "wiki": "",
+   "src": [
+    "https://www.hellasbakery.com/"
+   ]
+  },
+  {
+   "s": "crystal",
+   "c": "nature",
+   "top": 0,
+   "name": "Masque et tuba avec les lamantins",
+   "lat": 28.7845,
+   "lng": -82.6125,
+   "addr": "5297 S Cherokee Way, Homosassa, FL",
+   "txt": "Trois heures en petit bateau, six personnes maximum, avec un guide qui cherche les lamantins dans la rivière. Ils sont moins nombreux en été.",
+   "why": "L’une des rares régions des États-Unis où nager près d’eux est autorisé",
+   "price": "81 $ + taxes",
+   "dur": "3 h",
+   "when": "Dimanche, départ à 14 h",
+   "route": true,
+   "q": "Swim With Manatees, Homosassa",
+   "wiki": "",
+   "src": [
+    "https://snorkelwithmanatees.com/"
+   ]
+  },
+  {
+   "s": "crystal",
+   "c": "culture",
+   "top": 0,
+   "name": "Tertres amérindiens",
+   "lat": 28.9095,
+   "lng": -82.6285,
+   "addr": "3400 N Museum Point, Crystal River, FL",
+   "txt": "Un ancien centre cérémoniel au bord de la rivière. On monte au sommet du plus grand tertre par un escalier. Petit musée ouvert du jeudi au lundi.",
+   "why": "Un site vieux de 2 000 ans, calme, avec une belle vue sur les marais",
+   "price": "",
+   "dur": "1 h",
+   "when": "Dimanche en fin d’après-midi",
+   "route": false,
+   "q": "Crystal River Archaeological State Park",
+   "wiki": "Crystal River Archaeological State Park",
+   "src": [
+    "https://www.americasstateparks.org/state-park/crystal-river-archaeological/"
+   ]
+  },
+  {
+   "s": "destin",
+   "c": "eau",
+   "top": 0,
+   "name": "Baignade à Fanning Springs",
+   "lat": 29.5876,
+   "lng": -82.9355,
+   "addr": "18020 NW Highway 19, Fanning Springs, FL",
+   "txt": "Une source à 22 °C au bord de la Suwannee, à un peu plus d’une heure de Crystal River. Le ponton était en travaux fin 2026, la baignade restait ouverte.",
+   "why": "La pause la plus simple de la longue route : quatre minutes de détour",
+   "price": "6 $ par voiture",
+   "dur": "45 min",
+   "when": "Lundi matin",
+   "route": true,
+   "q": "Fanning Springs State Park",
+   "wiki": "Fanning Springs State Park",
+   "src": [
+    "https://www.floridastateparks.org/parks-and-trails/fanning-springs-state-park",
+    "https://www.americasstateparks.org/state-park/fanning-springs/"
+   ]
+  },
+  {
+   "s": "destin",
+   "c": "food",
+   "top": 0,
+   "name": "Huîtres à Apalachicola",
+   "lat": 29.7301,
+   "lng": -84.9855,
+   "addr": "313 Water St, Apalachicola, FL",
+   "txt": "Huîtres crues ou gratinées en terrasse chez Up the Creek, au-dessus de la rivière. En passant par la côte, il faut ajouter 1 h 15 de route.",
+   "why": "Le port de l’huître de Floride. La récolte sauvage, d’octobre à février, y a repris en 2026",
+   "price": "",
+   "dur": "1 h 15",
+   "when": "Lundi, de midi à 20 h",
+   "route": true,
+   "q": "Up the Creek Raw Bar, Apalachicola",
+   "wiki": "Apalachicola, Florida",
+   "src": [
+    "https://www.upthecreekrawbar.com/",
+    "https://www.apalachicolabay.org/business/up-the-creek-raw-bar/",
+    "https://www.npr.org/2026/02/25/nx-s1-5704228/oyster-harvesting-returns-to-parts-of-north-florida-bay-after-hiatus"
+   ]
+  },
+  {
+   "s": "destin",
+   "c": "food",
+   "top": 1,
+   "name": "Pêche du jour chez Dewey Destin",
+   "lat": 30.3966,
+   "lng": -86.513,
+   "addr": "9 Calhoun Ave, Destin, FL",
+   "txt": "L’adresse d’origine : une cabane sur un ponton de la baie, crevettes frites et poisson grillé. Sans réservation. Une deuxième salle donne sur le port.",
+   "why": "Tenue par la famille qui a donné son nom à la ville, les pieds presque dans l’eau",
+   "price": "25 à 35 $",
+   "dur": "1 h 15",
+   "when": "Mardi midi, ou avant 18 h",
+   "route": false,
+   "q": "Dewey Destin’s Seafood, Calhoun Ave, Destin",
+   "wiki": "",
+   "src": [
+    "https://places.singleplatform.com/dewey-destins-harborside/menu",
+    "https://beachguide.com/destin/dining/dewey-destin-s-seafood"
+   ]
+  },
+  {
+   "s": "destin",
+   "c": "food",
+   "top": 0,
+   "name": "Boshamps, sur le port",
+   "lat": 30.3912,
+   "lng": -86.4935,
+   "addr": "414 Harbor Blvd, Destin, FL",
+   "txt": "Cuisine du Sud et huîtres dans une maison avec terrasse, face au port et à l’île Holiday. Ouvert tous les jours, de 11 h à 21 h 30.",
+   "why": "Une cuisine du Sud plutôt que la friture habituelle, avec la vue sur le port",
+   "price": "",
+   "dur": "1 h 30",
+   "when": "Lundi ou mardi soir",
+   "route": false,
+   "q": "Boshamps Seafood & Oyster House, Destin",
+   "wiki": "",
+   "src": [
+    "https://www.boshamps.com/"
+   ]
+  },
+  {
+   "s": "destin",
+   "c": "soir",
+   "top": 1,
+   "name": "Jazz au Red Bar",
+   "lat": 30.3294,
+   "lng": -86.1653,
+   "addr": "70 Hotz Ave, Santa Rosa Beach, FL",
+   "txt": "Une salle couverte d’affiches et de guirlandes à Grayton Beach. L’orchestre maison joue du mardi au samedi, pendant le dîner.",
+   "why": "L’orchestre joue justement le mardi, à deux pas de la plage prévue l’après-midi",
+   "price": "",
+   "dur": "2 h",
+   "when": "Mardi, de 17 h 30 à 21 h",
+   "route": false,
+   "q": "The Red Bar, Grayton Beach",
+   "wiki": "",
+   "src": [
+    "https://sowal.com/node/139916",
+    "https://casago.com/santa-rosa-beach/restaurants/the-red-bar/"
+   ]
+  },
+  {
+   "s": "destin",
+   "c": "soir",
+   "top": 0,
+   "name": "Feu d’artifice sur le port",
+   "lat": 30.3948,
+   "lng": -86.5125,
+   "addr": "66 Harbor Blvd, Destin, FL",
+   "txt": "À HarborWalk Village, tir au-dessus des bateaux à 21 h, le lundi et le jeudi en été 2026. Programme 2027 à confirmer.",
+   "why": "Ça tombe le soir de l’arrivée, et la promenade du port est gratuite",
+   "price": "Gratuit",
+   "dur": "1 h",
+   "when": "Lundi à 21 h",
+   "route": false,
+   "q": "HarborWalk Village, Destin",
+   "wiki": "",
+   "src": [
+    "https://destinmiramar.pages.dev/events/harborwalk-village-fireworks-on-the-harbor-summer-2026"
+   ]
+  },
+  {
+   "s": "destin",
+   "c": "soir",
+   "top": 0,
+   "name": "Concert et bière chez AJ’s",
+   "lat": 30.3938,
+   "lng": -86.508,
+   "addr": "116 Harbor Blvd, Destin, FL",
+   "txt": "Grand bar de bois sur les quais, avec huîtres gratinées en bas et musique tous les soirs à l’étage.",
+   "why": "Le cœur de la vie nocturne de Destin, à pied du feu d’artifice",
+   "price": "",
+   "dur": "2 h",
+   "when": "Lundi ou mardi soir",
+   "route": false,
+   "q": "AJ’s Seafood & Oyster Bar, Destin",
+   "wiki": "",
+   "src": [
+    "https://www.ajsdestin.com/"
+   ]
+  },
+  {
+   "s": "destin",
+   "c": "soir",
+   "top": 0,
+   "name": "Coucher de soleil à Seaside",
+   "lat": 30.3196,
+   "lng": -86.1385,
+   "addr": "2236 E County Hwy 30A, Santa Rosa Beach, FL",
+   "txt": "Un verre sur le toit-terrasse de Bud & Alley’s, juste au-dessus des dunes et de la plage. Ouvert tous les jours jusqu’à 22 h.",
+   "why": "La vue la plus dégagée de Seaside sur le golfe, avant le dîner",
+   "price": "",
+   "dur": "1 h",
+   "when": "Mardi, vers 19 h",
+   "route": false,
+   "q": "Bud & Alley’s Roof Deck, Seaside",
+   "wiki": "",
+   "src": [
+    "https://www.budandalleys.com/"
+   ]
+  },
+  {
+   "s": "destin",
+   "c": "fun",
+   "top": 1,
+   "name": "Pêche en mer",
+   "lat": 30.3936,
+   "lng": -86.5045,
+   "addr": "210 Harbor Blvd, Destin, FL",
+   "txt": "Cinq heures sur un bateau partagé : canne, appâts et permis compris. Certains restaurants du port cuisinent ensuite votre poisson.",
+   "why": "Destin vit de la pêche, et les grands fonds sont plus proches qu’ailleurs sur la côte",
+   "price": "dès 95 $",
+   "dur": "5 h",
+   "when": "Mardi matin",
+   "route": false,
+   "q": "Destin party boat fishing, 210 Harbor Blvd",
+   "wiki": "",
+   "src": [
+    "https://www.tripshock.com/destin-5-hour-deep-sea-family-friendly-party-boat-fishing/details/5663/",
+    "https://places.singleplatform.com/dewey-destins-harborside/menu"
+   ]
+  },
+  {
+   "s": "destin",
+   "c": "eau",
+   "top": 0,
+   "name": "Sortie snorkeling en deux arrêts",
+   "lat": 30.3945,
+   "lng": -86.511,
+   "addr": "56 Harbor Blvd, Destin, FL",
+   "txt": "Un bateau vous emmène avec masque et tuba sur deux sites. La même compagnie propose une croisière dauphins à 25 $.",
+   "why": "La façon la plus simple de voir des poissons ici, sans louer de bateau",
+   "price": "50 $",
+   "dur": "",
+   "when": "Mardi matin, avant les orages",
+   "route": false,
+   "q": "Destin Snorkel, Harbor Blvd, Destin",
+   "wiki": "",
+   "src": [
+    "https://destinsnorkel.com/florida-snorkeling-rates/"
+   ]
+  },
+  {
+   "s": "destin",
+   "c": "fun",
+   "top": 0,
+   "name": "Parachute ascensionnel",
+   "lat": 30.3947,
+   "lng": -86.5135,
+   "addr": "16 Harbor Blvd, Destin, FL",
+   "txt": "Une dizaine de minutes en l’air à 120 m, seul ou à plusieurs, tiré par un bateau. Prévoir jusqu’à 1 h 30 en mer selon le nombre de passagers.",
+   "why": "Vus d’en haut, les bancs de sable et l’eau émeraude valent la sortie",
+   "price": "",
+   "dur": "1 h 30",
+   "when": "Matin, avant le vent et les orages",
+   "route": false,
+   "q": "Boogies Watersports, Destin",
+   "wiki": "",
+   "src": [
+    "https://www.boogieswatersports.com/parasailing/"
+   ]
+  },
+  {
+   "s": "destin",
+   "c": "fun",
+   "top": 0,
+   "name": "Parc aquatique Big Kahuna’s",
+   "lat": 30.3885,
+   "lng": -86.4725,
+   "addr": "1007 US-98 E, Destin, FL",
+   "txt": "Toboggans, rivière lente et piscine à vagues. En réservant une date en ligne, l’entrée descend à 55 $. Horaires 2027 à venir.",
+   "why": "Le grand parc aquatique américain dans toute sa démesure, au centre de Destin",
+   "price": "55 à 65 $ + parking",
+   "dur": "demi-journée",
+   "when": "Mardi, dès l’ouverture",
+   "route": false,
+   "q": "Big Kahuna’s Water Park, Destin",
+   "wiki": "Big Kahuna's",
+   "src": [
+    "https://www.bigkahunas.com/destin/tickets/"
+   ]
+  },
+  {
+   "s": "destin",
+   "c": "culture",
+   "top": 0,
+   "name": "Musée de l’armement de l’Air Force",
+   "lat": 30.4663,
+   "lng": -86.5615,
+   "addr": "100 Museum Dr, Eglin AFB, FL",
+   "txt": "Un avion espion SR-71, des bombardiers et des missiles, en plein air et en intérieur. Ouvert tous les jours, de 9 h à 17 h.",
+   "why": "L’avion à réaction le plus rapide jamais construit, et un bon plan en cas d’orage",
+   "price": "Gratuit",
+   "dur": "1 h 30",
+   "when": "Mardi, ou mercredi à 9 h",
+   "route": false,
+   "q": "Air Force Armament Museum, Eglin",
+   "wiki": "Air Force Armament Museum",
+   "src": [
+    "http://afarmamentmuseum.com/"
+   ]
+  },
+  {
+   "s": "destin",
+   "c": "nature",
+   "top": 0,
+   "name": "Dunes de Topsail Hill",
+   "lat": 30.37,
+   "lng": -86.2735,
+   "addr": "7525 W County Hwy 30A, Santa Rosa Beach, FL",
+   "txt": "Une plage de 5 km sans immeubles, derrière de hautes dunes et des lacs côtiers. On y va à pied, à vélo ou en navette. Pas de surveillance.",
+   "why": "La plage la plus sauvage entre Destin et la 30A, loin de la foule d’août",
+   "price": "6 $ par voiture",
+   "dur": "2 à 3 h",
+   "when": "Mardi matin",
+   "route": false,
+   "q": "Topsail Hill Preserve State Park",
+   "wiki": "Topsail Hill Preserve State Park",
+   "src": [
+    "https://www.americasstateparks.org/state-park/topsail-hill-preserve/"
+   ]
+  }
+ ],
+ "existing": [
+  {
+   "name": "Musée Dalí",
+   "c": "culture",
+   "why": "Des toiles monumentales, dans un bâtiment percé d’une bulle de verre",
+   "dur": "2 h",
+   "when": "Vendredi après-midi, avant 18 h"
+  },
+  {
+   "name": "Fort De Soto",
+   "c": "nature",
+   "why": "Une plage sans hôtels, avec un fort de 1898 à visiter en maillot",
+   "dur": "demi-journée",
+   "when": "Samedi matin"
+  },
+  {
+   "name": "Clearwater Beach",
+   "c": "eau",
+   "why": "Plage facile et artistes de rue tous les soirs sur la jetée",
+   "dur": "2 h",
+   "when": "Coucher du soleil"
+  },
+  {
+   "name": "Busch Gardens",
+   "c": "fun",
+   "why": "Parmi les montagnes russes les plus intenses de Floride",
+   "dur": "journée",
+   "when": "Samedi, dès l’ouverture"
+  },
+  {
+   "name": "Ybor City",
+   "c": "soir",
+   "why": "Coqs en liberté le jour, bars et clubs dans les bâtiments en brique le soir",
+   "dur": "2 à 3 h",
+   "when": "Samedi soir"
+  },
+  {
+   "name": "Sunken Gardens",
+   "c": "nature",
+   "why": "Un jardin tropical ombragé en pleine ville, avec des flamants",
+   "dur": "1 h",
+   "when": "Matin"
+  },
+  {
+   "name": "Tarpon Springs",
+   "c": "culture",
+   "why": "Un vrai port grec, avec ses bateaux d’éponges et ses tavernes",
+   "dur": "1 h 30",
+   "when": "Dimanche midi"
+  },
+  {
+   "name": "Sirènes de Weeki Wachee",
+   "c": "fun",
+   "why": "Un spectacle né en 1947, joué dans la source elle-même",
+   "dur": "3 h",
+   "when": "Dimanche, dès 9 h"
+  },
+  {
+   "name": "Kayak à Three Sisters Springs",
+   "c": "eau",
+   "why": "Une eau si claire que le kayak semble posé sur le vide",
+   "dur": "2 à 3 h",
+   "when": "Lever du jour ou fin d’après-midi"
+  },
+  {
+   "name": "Pêche aux coquilles Saint-Jacques",
+   "c": "eau",
+   "why": "Une chasse au trésor en apnée, puis on mange sa récolte",
+   "dur": "demi-journée",
+   "when": "Matin, de juillet à fin septembre"
+  },
+  {
+   "name": "Rainbow Springs",
+   "c": "eau",
+   "why": "L’une des plus grandes sources de Floride, moins courue que Crystal River",
+   "dur": "demi-journée",
+   "when": "Matin"
+  },
+  {
+   "name": "Wakulla Springs",
+   "c": "nature",
+   "why": "Un plongeoir au-dessus d’une source géante, au milieu de la longue route",
+   "dur": "2 h",
+   "when": "Lundi midi"
+  },
+  {
+   "name": "Crab Island",
+   "c": "eau",
+   "why": "La fête flottante de Destin, avec de l’eau turquoise à la taille",
+   "dur": "demi-journée",
+   "when": "Mardi matin"
+  },
+  {
+   "name": "Grayton Beach",
+   "c": "eau",
+   "why": "Dunes, forêt et lac au bord du golfe, dans un même parc",
+   "dur": "2 à 3 h",
+   "when": "Mardi après-midi"
+  },
+  {
+   "name": "Plage de Henderson",
+   "c": "eau",
+   "why": "La plage la plus tranquille à cinq minutes du centre de Destin",
+   "dur": "2 h",
+   "when": "Matin"
+  },
+  {
+   "name": "Seaside et la 30A",
+   "c": "culture",
+   "why": "Le décor réel de The Truman Show, à parcourir à vélo sur piste",
+   "dur": "2 à 3 h",
+   "when": "Mardi en fin de journée"
+  },
+  {
+   "name": "Pensacola Beach",
+   "c": "eau",
+   "why": "Un dernier bain sur du sable blanc avant la Louisiane",
+   "dur": "2 h",
+   "when": "Mercredi matin"
+  }
+ ]
+}

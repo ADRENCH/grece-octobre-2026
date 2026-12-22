@@ -1,0 +1,897 @@
+{
+ "new": [
+  {
+   "s": "miami",
+   "c": "soir",
+   "top": 1,
+   "name": "Ball & Chain",
+   "lat": 25.7659,
+   "lng": -80.2198,
+   "addr": "1513 SW 8th St, Miami, FL",
+   "txt": "Groupes cubains du midi à la nuit, piste de danse et mojitos dans la cour. Après 20 h, 21 ans minimum et passeport exigé.",
+   "why": "Un club de Calle Ocho avec de la musique en direct tous les jours, sans droit d'entrée.",
+   "price": "Entrée gratuite",
+   "dur": "2 h",
+   "when": "Soir",
+   "route": false,
+   "q": "Ball & Chain, Miami",
+   "wiki": "",
+   "src": [
+    "https://ballandchainmiami.com/"
+   ]
+  },
+  {
+   "s": "miami",
+   "c": "food",
+   "top": 1,
+   "name": "Sandwich cubain chez Sanguich",
+   "lat": 25.7657,
+   "lng": -80.2286,
+   "addr": "2057 SW 8th St, Miami, FL",
+   "txt": "Petit comptoir de Little Havana : pain pressé, porc rôti, jambon et cornichons. Ouvert tous les jours de 10 h à 18 h.",
+   "why": "Souvent cité comme le meilleur cubano de la ville, cinq étoiles chez Time Out.",
+   "price": "",
+   "dur": "45 min",
+   "when": "Midi",
+   "route": false,
+   "q": "Sanguich de Miami, Little Havana",
+   "wiki": "",
+   "src": [
+    "https://sanguich.com/locations/",
+    "https://www.timeout.com/miami/restaurants/sanguich-de-miami"
+   ]
+  },
+  {
+   "s": "miami",
+   "c": "eau",
+   "top": 1,
+   "name": "Stiltsville en bateau",
+   "lat": 25.727,
+   "lng": -80.237,
+   "addr": "Dinner Key Marina, Coconut Grove, Miami, FL",
+   "txt": "Deux heures de bateau guidé jusqu'aux maisons sur pilotis plantées au milieu de la baie de Biscayne. Départ de Coconut Grove.",
+   "why": "Il n'en reste qu'une poignée, menacées par les ouragans, et on n'y accède que par l'eau.",
+   "price": "70 $",
+   "dur": "2 h",
+   "when": "Matin",
+   "route": false,
+   "q": "Dinner Key Marina, Biscayne National Park Institute, Miami",
+   "wiki": "Stiltsville",
+   "src": [
+    "https://www.biscaynenationalparkinstitute.org/"
+   ]
+  },
+  {
+   "s": "miami",
+   "c": "eau",
+   "top": 0,
+   "name": "Venetian Pool",
+   "lat": 25.746,
+   "lng": -80.2733,
+   "addr": "2701 De Soto Blvd, Coral Gables, FL",
+   "txt": "Baignade dans une ancienne carrière de corail, avec grottes et cascades. Ouvert de 10 h à 16 h 30, fermé le lundi.",
+   "why": "Une piscine de 1924 alimentée par une nappe d'eau douce, rouverte après de gros travaux.",
+   "price": "23 $",
+   "dur": "2 h",
+   "when": "Dimanche, à l'ouverture",
+   "route": false,
+   "q": "Venetian Pool, Coral Gables",
+   "wiki": "Venetian Pool",
+   "src": [
+    "https://www.coralgables.com/venetianpool"
+   ]
+  },
+  {
+   "s": "miami",
+   "c": "culture",
+   "top": 0,
+   "name": "Pérez Art Museum",
+   "lat": 25.7859,
+   "lng": -80.1862,
+   "addr": "1103 Biscayne Blvd, Miami, FL",
+   "txt": "Art moderne et contemporain des Amériques, dans un bâtiment de Herzog & de Meuron ouvert sur la baie. Fermé le mardi et le mercredi.",
+   "why": "Au frais pendant l'orage de l'après-midi, avec une terrasse face à l'eau et des jardins suspendus.",
+   "price": "18 $",
+   "dur": "2 h",
+   "when": "Après-midi",
+   "route": false,
+   "q": "Perez Art Museum Miami",
+   "wiki": "Pérez Art Museum Miami",
+   "src": [
+    "https://pamm.org/visit"
+   ]
+  },
+  {
+   "s": "miami",
+   "c": "culture",
+   "top": 0,
+   "name": "Rubell Museum",
+   "lat": 25.7996,
+   "lng": -80.2144,
+   "addr": "1100 NW 23rd St, Miami, FL",
+   "txt": "Une collection privée d'art contemporain dans d'anciens entrepôts, à dix minutes de Wynwood. Fermé le lundi et le mardi.",
+   "why": "Une des grandes collections privées du pays, qui se combine bien avec Wynwood.",
+   "price": "18 $",
+   "dur": "1 h 30",
+   "when": "Samedi ou dimanche",
+   "route": false,
+   "q": "Rubell Museum Miami",
+   "wiki": "Rubell Museum",
+   "src": [
+    "https://rubellmuseum.org/miami/visit-miami"
+   ]
+  },
+  {
+   "s": "miami",
+   "c": "soir",
+   "top": 0,
+   "name": "Café La Trova",
+   "lat": 25.7661,
+   "lng": -80.2105,
+   "addr": "971 SW 8th St, Miami, FL",
+   "txt": "Cuisine cubaine et cocktails préparés par des cantineros en tenue. Ouvert dès 16 h, happy hour au bar jusqu'à 19 h. Réservez.",
+   "why": "Un bar régulièrement classé parmi les 50 meilleurs du monde.",
+   "price": "",
+   "dur": "2 h",
+   "when": "Soir",
+   "route": false,
+   "q": "Cafe La Trova, Miami",
+   "wiki": "",
+   "src": [
+    "https://www.cafelatrova.com/location/cafe-la-trova/",
+    "https://www.timeout.com/miami/restaurants/cafe-la-trova"
+   ]
+  },
+  {
+   "s": "miami",
+   "c": "soir",
+   "top": 0,
+   "name": "Mac's Club Deuce",
+   "lat": 25.7862,
+   "lng": -80.1322,
+   "addr": "222 14th St, Miami Beach, FL",
+   "txt": "Billard, néons et juke-box dans un bar sans façon, ouvert de 8 h à 5 h. Prévoyez du liquide, la carte n'est pas acceptée.",
+   "why": "Le plus vieux bar de Miami Beach a fêté ses 100 ans en 2026. Deux verres pour un avant 17 h.",
+   "price": "",
+   "dur": "1 h",
+   "when": "Fin de soirée",
+   "route": false,
+   "q": "Mac's Club Deuce, Miami Beach",
+   "wiki": "",
+   "src": [
+    "https://www.inyourpocket.com/united-states/miami/venues/macs-club-deuce",
+    "https://www.axios.com/local/miami/2026/09/04/south-beach-bar-macs-club-deuce-turns-100"
+   ]
+  },
+  {
+   "s": "miami",
+   "c": "soir",
+   "top": 0,
+   "name": "Lagniappe",
+   "lat": 25.8082,
+   "lng": -80.1909,
+   "addr": "3425 NE 2nd Ave, Miami, FL",
+   "txt": "On choisit une bouteille et une planche de fromages, puis on s'installe dans le jardin. Concert tous les soirs de 21 h à minuit.",
+   "why": "Un bar à vin de quartier, à deux pas de Wynwood, loin des clubs hors de prix.",
+   "price": "",
+   "dur": "2 h",
+   "when": "Soir",
+   "route": false,
+   "q": "Lagniappe House, Miami",
+   "wiki": "",
+   "src": [
+    "https://www.lagniappehouse.com/"
+   ]
+  },
+  {
+   "s": "miami",
+   "c": "food",
+   "top": 0,
+   "name": "La Sandwicherie",
+   "lat": 25.7865,
+   "lng": -80.1321,
+   "addr": "229 14th St, Miami Beach, FL",
+   "txt": "Baguettes garnies et smoothies au comptoir, sur la rue, de 7 h à 5 h du matin. Juste en face du Mac's Club Deuce.",
+   "why": "Le bon plan de South Beach pour manger à toute heure sans se ruiner.",
+   "price": "environ 12 $",
+   "dur": "30 min",
+   "when": "Après la plage ou la nuit",
+   "route": false,
+   "q": "La Sandwicherie Miami Beach",
+   "wiki": "",
+   "src": [
+    "https://www.lasandwicherie.com/"
+   ]
+  },
+  {
+   "s": "miami",
+   "c": "food",
+   "top": 0,
+   "name": "Versailles et sa ventanita",
+   "lat": 25.765,
+   "lng": -80.2527,
+   "addr": "3555 SW 8th St, Miami, FL",
+   "txt": "Un café serré et un pastelito à la goyave, commandés à la fenêtre et avalés debout. Salle à miroirs pour un vrai repas.",
+   "why": "Le quartier général des Cubains de Miami, où l'on parle politique autour d'un cafecito.",
+   "price": "",
+   "dur": "30 min",
+   "when": "Matin",
+   "route": false,
+   "q": "Versailles Restaurant Cuban Cuisine, Miami",
+   "wiki": "",
+   "src": [
+    "https://www.versaillesrestaurant.com/"
+   ]
+  },
+  {
+   "s": "miami",
+   "c": "food",
+   "top": 0,
+   "name": "Glaces d'Azucar",
+   "lat": 25.7658,
+   "lng": -80.2196,
+   "addr": "1503 SW 8th St, Miami, FL",
+   "txt": "Glaces artisanales aux parfums cubains, comme l'Abuela Maria : vanille, goyave, fromage frais et biscuits. À côté de Domino Park.",
+   "why": "La pause fraîche évidente pendant la visite de Little Havana, ouverte jusqu'à 22 h.",
+   "price": "",
+   "dur": "20 min",
+   "when": "Après-midi",
+   "route": false,
+   "q": "Azucar Ice Cream, Little Havana, Miami",
+   "wiki": "",
+   "src": [
+    "https://www.azucaricecream.com/location/azucar-ice-cream-miami-fl/"
+   ]
+  },
+  {
+   "s": "miami",
+   "c": "fun",
+   "top": 0,
+   "name": "Hors-bord Thriller",
+   "lat": 25.7784,
+   "lng": -80.1855,
+   "addr": "401 Biscayne Blvd, Miami, FL",
+   "txt": "Tour de la baie et de South Beach à pleine vitesse, musique à fond. Départ de Bayside tous les jours.",
+   "why": "La version à sensations de la croisière sur la baie. Remise de 10 $ à 10 h et 10 h 30.",
+   "price": "dès 40 $",
+   "dur": "45 min",
+   "when": "Matin",
+   "route": false,
+   "q": "Thriller Miami Speedboat Adventures",
+   "wiki": "",
+   "src": [
+    "https://thrillermiami.com/"
+   ]
+  },
+  {
+   "s": "miami",
+   "c": "nature",
+   "top": 0,
+   "name": "Kayak à Oleta River",
+   "lat": 25.9262,
+   "lng": -80.1385,
+   "addr": "3400 NE 163rd St, North Miami Beach, FL",
+   "txt": "Location de kayaks et de paddles pour suivre les canaux dans la mangrove jusqu'à la baie. Ouvert tous les jours de 8 h à 17 h.",
+   "why": "Une vraie mangrove à une demi-heure de South Beach, dans un grand parc d'État.",
+   "price": "",
+   "dur": "2 h",
+   "when": "Matin",
+   "route": false,
+   "q": "Oleta River Adventures, North Miami Beach",
+   "wiki": "Oleta River State Park",
+   "src": [
+    "https://oletariveradventures.com/"
+   ]
+  },
+  {
+   "s": "keys",
+   "c": "food",
+   "top": 0,
+   "name": "Robert Is Here",
+   "lat": 25.4474,
+   "lng": -80.5019,
+   "addr": "19200 SW 344th St, Homestead, FL",
+   "txt": "Milk-shakes à la mangue, à la goyave ou au key lime, fruits tropicaux à goûter et petite ferme derrière. Tous les jours de 9 h à 18 h.",
+   "why": "Un stand de fruits familial depuis 1959, à dix minutes de la route, juste avant les Keys.",
+   "price": "environ 10 $",
+   "dur": "30 min",
+   "when": "Matin",
+   "route": true,
+   "q": "Robert Is Here Fruit Stand, Homestead",
+   "wiki": "",
+   "src": [
+    "https://www.robertishere.com/pages/about-us"
+   ]
+  },
+  {
+   "s": "keys",
+   "c": "food",
+   "top": 0,
+   "name": "Alabama Jack's",
+   "lat": 25.2899,
+   "lng": -80.3797,
+   "addr": "58000 Card Sound Rd, Key Largo, FL",
+   "txt": "Beignets de conque et bière fraîche au-dessus de la mangrove, par la petite route de Card Sound. Péage de 1,50 $, ferme à la nuit.",
+   "why": "Un vieux bar de bord d'eau fréquenté par les motards et les pêcheurs. En vente fin 2026, à vérifier.",
+   "price": "",
+   "dur": "1 h",
+   "when": "Midi",
+   "route": true,
+   "q": "Alabama Jack's, Card Sound Road",
+   "wiki": "",
+   "src": [
+    "https://www.floridarambler.com/florida-keys-getaways/alabama-jacks/",
+    "https://visitfloridakeys.com/business-directory/alabama-jacks"
+   ]
+  },
+  {
+   "s": "keys",
+   "c": "food",
+   "top": 0,
+   "name": "Florida Keys Brewing",
+   "lat": 24.917,
+   "lng": -80.6365,
+   "addr": "81611 Old Hwy, Islamorada, FL",
+   "txt": "Bières brassées sur l'île, à boire dans un jardin décoré de mosaïques. Ouvert de 11 h à 22 h le mardi.",
+   "why": "À quelques minutes de Robbie's, une halte à l'ombre pour tout le monde sauf le conducteur.",
+   "price": "",
+   "dur": "45 min",
+   "when": "Après-midi",
+   "route": true,
+   "q": "Florida Keys Brewing Company, Islamorada",
+   "wiki": "",
+   "src": [
+    "https://floridakeysbrewingco.com/"
+   ]
+  },
+  {
+   "s": "keys",
+   "c": "nature",
+   "top": 1,
+   "name": "Turtle Hospital",
+   "lat": 24.7098,
+   "lng": -81.1006,
+   "addr": "2396 Overseas Hwy, Marathon, FL",
+   "txt": "Visite guidée d'un hôpital pour tortues marines : salle d'opération, puis bassins des patientes. Départ toutes les demi-heures, de 9 h à 16 h.",
+   "why": "Le premier hôpital agréé pour tortues marines au monde. Votre billet paie les soins. Réservez.",
+   "price": "38 $",
+   "dur": "1 h 30",
+   "when": "Tous les jours, 9 h à 16 h",
+   "route": true,
+   "q": "The Turtle Hospital, Marathon",
+   "wiki": "",
+   "src": [
+    "https://www.turtlehospital.org/visit-us/"
+   ]
+  },
+  {
+   "s": "keys",
+   "c": "culture",
+   "top": 1,
+   "name": "Pigeon Key et le vieux pont",
+   "lat": 24.7078,
+   "lng": -81.1168,
+   "addr": "1090 Overseas Hwy, Marathon, FL",
+   "txt": "Un petit train roule sur l'ancien Seven Mile Bridge jusqu'à l'îlot des ouvriers du chemin de fer. Départs à 10 h, 11 h 30, 13 h et 14 h 30.",
+   "why": "On marche au-dessus de l'eau turquoise, face au pont actuel. Gratuit à pied sur le pont : 3,5 km.",
+   "price": "30 $, ou 15 $ à pied",
+   "dur": "2 h",
+   "when": "Matin ou début d'après-midi",
+   "route": true,
+   "q": "Pigeon Key Visitor Center, Marathon",
+   "wiki": "Pigeon Key",
+   "src": [
+    "https://www.floridarambler.com/florida-keys-getaways/pigeon-key/",
+    "https://pigeonkey.net/"
+   ]
+  },
+  {
+   "s": "keys",
+   "c": "food",
+   "top": 0,
+   "name": "Keys Fisheries",
+   "lat": 24.7168,
+   "lng": -81.0958,
+   "addr": "3502 Gulfview Ave, Marathon, FL",
+   "txt": "On commande au guichet le Reuben à la langouste, puis on mange sur le quai devant les bateaux. Tous les jours de 11 h à 21 h.",
+   "why": "Un vrai port de pêche, avec la poissonnerie sur place et vue sur la baie.",
+   "price": "environ 22 $",
+   "dur": "1 h",
+   "when": "Midi",
+   "route": true,
+   "q": "Keys Fisheries, Marathon",
+   "wiki": "",
+   "src": [
+    "https://www.keysfisheries.com/menu/",
+    "https://www.keywestvacationcenter.com/2026/09/15/marathon-florida-keys/"
+   ]
+  },
+  {
+   "s": "keys",
+   "c": "food",
+   "top": 0,
+   "name": "No Name Pub",
+   "lat": 24.6979,
+   "lng": -81.3513,
+   "addr": "30813 Watson Blvd, Big Pine Key, FL",
+   "txt": "Pizza et rillettes de poisson fumé dans une salle tapissée de billets d'un dollar. Ouvert tous les jours de 11 h à 22 h.",
+   "why": "Un pub de 1936 caché au bout d'une petite route, dans le quartier des cerfs nains.",
+   "price": "",
+   "dur": "1 h",
+   "when": "Midi ou fin de journée",
+   "route": true,
+   "q": "No Name Pub, Big Pine Key",
+   "wiki": "",
+   "src": [
+    "https://www.nonamepub.com/",
+    "https://www.keywestvacationcenter.com/2026/09/16/big-pine-key-lower-keys/"
+   ]
+  },
+  {
+   "s": "keys",
+   "c": "nature",
+   "top": 0,
+   "name": "Cerfs nains et Blue Hole",
+   "lat": 24.7065,
+   "lng": -81.3806,
+   "addr": "Key Deer Blvd, Big Pine Key, FL",
+   "txt": "Une plateforme au-dessus d'un étang où vivent tortues et alligators. Les cerfs des Keys broutent le long des routes voisines.",
+   "why": "Des cerfs hauts de 70 cm qui ne vivent que dans ces îles. Ne les nourrissez pas.",
+   "price": "Gratuit",
+   "dur": "30 min",
+   "when": "Fin de journée",
+   "route": true,
+   "q": "Blue Hole, National Key Deer Refuge, Big Pine Key",
+   "wiki": "National Key Deer Refuge",
+   "src": [
+    "https://www.keywestvacationcenter.com/2026/09/16/big-pine-key-lower-keys/",
+    "https://floridahikes.com/blue-hole/"
+   ]
+  },
+  {
+   "s": "keys",
+   "c": "soir",
+   "top": 1,
+   "name": "Green Parrot",
+   "lat": 24.5543,
+   "lng": -81.802,
+   "addr": "601 Whitehead St, Key West, FL",
+   "txt": "Blues, funk et rock dans un bar ouvert sur la rue, à l'écart de Duval Street. Ouvert de 10 h à 2 h en semaine.",
+   "why": "Le bar où vont vraiment les habitants, avec des groupes d'un très bon niveau.",
+   "price": "",
+   "dur": "2 h",
+   "when": "Soir",
+   "route": false,
+   "q": "Green Parrot Bar, Key West",
+   "wiki": "",
+   "src": [
+    "https://www.greenparrot.com/",
+    "https://www.keywesttourist.com/bars-saloons/green-parrot-bar/"
+   ]
+  },
+  {
+   "s": "keys",
+   "c": "food",
+   "top": 0,
+   "name": "Blue Heaven",
+   "lat": 24.5518,
+   "lng": -81.803,
+   "addr": "729 Thomas St, Key West, FL",
+   "txt": "Petit-déjeuner sous les arbres d'une cour en sable, parmi les coqs en liberté. Sans réservation le matin, de 8 h à 14 h 30.",
+   "why": "Homard Benedict et tarte au citron vert à la meringue géante. Arrivez dès 8 h.",
+   "price": "",
+   "dur": "1 h 30",
+   "when": "Matin",
+   "route": false,
+   "q": "Blue Heaven, Key West",
+   "wiki": "",
+   "src": [
+    "https://www.blueheavenkw.com/"
+   ]
+  },
+  {
+   "s": "keys",
+   "c": "food",
+   "top": 0,
+   "name": "Hogfish Bar & Grill",
+   "lat": 24.5645,
+   "lng": -81.7325,
+   "addr": "6810 Front St, Stock Island, FL",
+   "txt": "Le sandwich Killer Hogfish, poisson local, oignons et fromage dans un pain cubain, face au port de pêche. De 11 h à 22 h.",
+   "why": "Un poisson rarement servi ailleurs, pêché au harpon, à dix minutes du centre.",
+   "price": "",
+   "dur": "1 h 30",
+   "when": "Midi ou soir",
+   "route": false,
+   "q": "Hogfish Bar and Grill, Stock Island",
+   "wiki": "",
+   "src": [
+    "https://www.hogfishbar.com/"
+   ]
+  },
+  {
+   "s": "keys",
+   "c": "eau",
+   "top": 0,
+   "name": "Plage de Fort Zachary Taylor",
+   "lat": 24.546,
+   "lng": -81.81,
+   "addr": "601 Howard England Way, Key West, FL",
+   "txt": "Snorkeling dès le bord autour des digues de rochers, pins pour l'ombre et fort de la guerre de Sécession. De 8 h au coucher du soleil.",
+   "why": "La meilleure plage de Key West. Prenez des chaussures d'eau, il y a des galets.",
+   "price": "6 $ par voiture",
+   "dur": "2 h",
+   "when": "Matin",
+   "route": false,
+   "q": "Fort Zachary Taylor Historic State Park",
+   "wiki": "Fort Zachary Taylor Historic State Park",
+   "src": [
+    "https://www.floridastateparks.org/parks-and-trails/fort-zachary-taylor-historic-state-park"
+   ]
+  },
+  {
+   "s": "keys",
+   "c": "eau",
+   "top": 0,
+   "name": "Voile et vin au coucher du soleil",
+   "lat": 24.56,
+   "lng": -81.807,
+   "addr": "255 Front St, Key West, FL",
+   "txt": "Deux heures sur une goélette, avec dégustation de vins et bouchées. Départ tous les jours selon la météo, 26 passagers maximum.",
+   "why": "Le coucher de soleil de Mallory Square, mais vu du large et sans la foule.",
+   "price": "115 $",
+   "dur": "2 h",
+   "when": "Coucher du soleil",
+   "route": false,
+   "q": "Danger Charters, Key West",
+   "wiki": "",
+   "src": [
+    "https://dangercharters.com/pricing-specials/",
+    "https://dangercharters.com/"
+   ]
+  },
+  {
+   "s": "keys",
+   "c": "fun",
+   "top": 0,
+   "name": "Kayak transparent de nuit",
+   "lat": 24.564,
+   "lng": -81.736,
+   "addr": "",
+   "txt": "Balade guidée dans la mangrove en kayak transparent éclairé par des LED : on voit passer les poissons sous ses pieds.",
+   "why": "Une activité pour après la chaleur, bien plus calme que Duval Street.",
+   "price": "environ 90 $",
+   "dur": "1 h 30",
+   "when": "À la nuit tombée",
+   "route": false,
+   "q": "Key West Boat and Jet Ski Adventures night kayak",
+   "wiki": "",
+   "src": [
+    "https://www.aaa.com/tripcanvas/thing-to-do/guided-night-kayak-adventure-tour-in-luminous-lagoon-328038P8"
+   ]
+  },
+  {
+   "s": "naples",
+   "c": "food",
+   "top": 1,
+   "name": "Joanie's Blue Crab Cafe",
+   "lat": 25.9015,
+   "lng": -81.295,
+   "addr": "39395 Tamiami Trail E, Ochopee, FL",
+   "txt": "Cabane rouge au bord de la route : crabe bleu, beignets d'alligator et cuisses de grenouille. Le midi seulement, appelez avant.",
+   "why": "La halte déjeuner historique de la Tamiami Trail, à 15 minutes d'Everglades City.",
+   "price": "",
+   "dur": "1 h",
+   "when": "Midi",
+   "route": true,
+   "q": "Joanie's Blue Crab Cafe, Ochopee",
+   "wiki": "",
+   "src": [
+    "https://wanderlog.com/place/details/762627/joanies-blue-crab-cafe",
+    "https://www.floridarambler.com/scenic-drives/tamiami-trail-scenic-drive-everglades/"
+   ]
+  },
+  {
+   "s": "naples",
+   "c": "culture",
+   "top": 1,
+   "name": "Galerie de Clyde Butcher",
+   "lat": 25.8553,
+   "lng": -81.0262,
+   "addr": "52388 Tamiami Trail E, Ochopee, FL",
+   "txt": "Immenses tirages en noir et blanc des Everglades. Des marches guidées dans l'eau du marais partent d'ici, sur réservation.",
+   "why": "Le grand photographe de la Floride sauvage, exposé là où il travaille, tout près d'Oasis.",
+   "price": "",
+   "dur": "45 min",
+   "when": "10 h à 17 h",
+   "route": true,
+   "q": "Clyde Butcher's Big Cypress Gallery, Ochopee",
+   "wiki": "",
+   "src": [
+    "https://www.eventbrite.at/o/clyde-butchers-big-cypress-gallery-51011316033",
+    "https://www.timeout.com/miami/things-to-do/big-cypress-gallery"
+   ]
+  },
+  {
+   "s": "naples",
+   "c": "nature",
+   "top": 0,
+   "name": "Boucle de Turner River Road",
+   "lat": 25.8907,
+   "lng": -81.2703,
+   "addr": "Turner River Rd et US-41, Ochopee, FL",
+   "txt": "Piste de 27 km le long d'un canal, à parcourir vitres baissées : alligators, hérons et parfois loutres. Praticable en voiture normale.",
+   "why": "Un safari sans quitter la clim, dans la réserve de Big Cypress, donc sans supplément Everglades.",
+   "price": "Gratuit",
+   "dur": "1 h 15",
+   "when": "Matin ou fin de journée",
+   "route": true,
+   "q": "H.P. Williams Roadside Park, Turner River Road, Ochopee",
+   "wiki": "",
+   "src": [
+    "https://www.nps.gov/bicy/planyourvisit/conditions.htm",
+    "https://www.floridarambler.com/scenic-drives/tamiami-trail-scenic-drive-everglades/"
+   ]
+  },
+  {
+   "s": "naples",
+   "c": "fun",
+   "top": 0,
+   "name": "QG du Skunk Ape",
+   "lat": 25.8922,
+   "lng": -81.269,
+   "addr": "40904 Tamiami Trail E, Ochopee, FL",
+   "txt": "Boutique et petit musée consacrés au Bigfoot des Everglades, avec serpents, alligators et oiseaux à voir de près.",
+   "why": "Le musée de bord de route américain par excellence, tenu par un chasseur de Bigfoot.",
+   "price": "environ 15 $",
+   "dur": "30 min",
+   "when": "9 h à 17 h",
+   "route": true,
+   "q": "Skunk Ape Research Headquarters, Ochopee",
+   "wiki": "",
+   "src": [
+    "https://www.skunkape.info/",
+    "https://floridainsider.com/?p=814",
+    "https://www.paradisecoast.com/listing/skunk-ape-headquarters"
+   ]
+  },
+  {
+   "s": "naples",
+   "c": "culture",
+   "top": 0,
+   "name": "La plus petite poste du pays",
+   "lat": 25.9013,
+   "lng": -81.304,
+   "addr": "38000 Tamiami Trail E, Ochopee, FL",
+   "txt": "Une cabane de 2 m sur 2,5 m où l'on poste encore ses cartes. Ouverte en semaine, avec une coupure en fin de matinée.",
+   "why": "Un ancien abri à tuyaux devenu bureau de poste en 1953. Cachet d'Ochopee sur vos cartes.",
+   "price": "Gratuit",
+   "dur": "10 min",
+   "when": "En semaine",
+   "route": true,
+   "q": "Ochopee Post Office",
+   "wiki": "Ochopee, Florida",
+   "src": [
+    "https://www.mccooltravel.com/things-to-do-in-the-everglades-in-ochopee-fl/",
+    "https://www.floridarambler.com/scenic-drives/tamiami-trail-scenic-drive-everglades/"
+   ]
+  },
+  {
+   "s": "naples",
+   "c": "food",
+   "top": 0,
+   "name": "City Seafood",
+   "lat": 25.857,
+   "lng": -81.3875,
+   "addr": "702 Begonia St, Everglades City, FL",
+   "txt": "Poissonnerie et comptoir sur la rivière Barron : sandwich au mérou, conque frite, alligator. En semaine, ferme à 15 h.",
+   "why": "À côté des départs d'airboat, avec vue sur la rivière et les pélicans.",
+   "price": "environ 18 $",
+   "dur": "1 h",
+   "when": "Midi",
+   "route": true,
+   "q": "City Seafood, Everglades City",
+   "wiki": "",
+   "src": [
+    "https://city-seafood-everglades.pages.dev/",
+    "https://www.paradisecoast.com/listing/city-seafood"
+   ]
+  },
+  {
+   "s": "naples",
+   "c": "nature",
+   "top": 0,
+   "name": "Kayak dans les tunnels de mangrove",
+   "lat": 25.8601,
+   "lng": -81.3796,
+   "addr": "605 Buckner Ave N, Everglades City, FL",
+   "txt": "Sortie guidée sous les palétuviers, l'été à 8 h ou 9 h seulement. Donc le vendredi, en dormant à Everglades City. Prévoyez un répulsif.",
+   "why": "Le marais en silence, à l'opposé de l'airboat. Supplément Everglades de 100 $ à vérifier.",
+   "price": "89 à 99 $",
+   "dur": "3 à 4 h",
+   "when": "Vendredi matin",
+   "route": true,
+   "q": "Everglades Adventures Kayak Tours, Everglades City",
+   "wiki": "",
+   "src": [
+    "https://www.evergladesadventures.com/guided-kayak-tours"
+   ]
+  },
+  {
+   "s": "naples",
+   "c": "food",
+   "top": 0,
+   "name": "The Dock at Crayton Cove",
+   "lat": 26.133,
+   "lng": -81.7941,
+   "addr": "845 12th Ave S, Naples, FL",
+   "txt": "Mérou, crevettes du golfe et huîtres sur un ponton couvert du port de plaisance. Sans réservation, service jusqu'à 21 h.",
+   "why": "Une institution de 1976, à dix minutes à pied de la plage.",
+   "price": "",
+   "dur": "1 h 30",
+   "when": "Soir",
+   "route": false,
+   "q": "The Dock at Crayton Cove, Naples",
+   "wiki": "",
+   "src": [
+    "https://www.dockcraytoncove.com/",
+    "https://www.yahoo.com/lifestyle/articles/best-naples-restaurants-6-classics-113358774.html"
+   ]
+  },
+  {
+   "s": "naples",
+   "c": "nature",
+   "top": 0,
+   "name": "Jardin botanique de Naples",
+   "lat": 26.1065,
+   "lng": -81.7713,
+   "addr": "4820 Bayshore Dr, Naples, FL",
+   "txt": "Jardins tropicaux du Brésil, des Caraïbes et d'Asie, bassins de nénuphars géants et sentiers. Tous les jours de 9 h à 17 h.",
+   "why": "Le bon choix du vendredi matin, avant la route vers St. Petersburg et avant la chaleur.",
+   "price": "27 $",
+   "dur": "2 h",
+   "when": "Matin, dès l'ouverture",
+   "route": false,
+   "q": "Naples Botanical Garden",
+   "wiki": "Naples Botanical Garden",
+   "src": [
+    "https://www.naplesgarden.org/visit/plan-your-visit/"
+   ]
+  }
+ ],
+ "existing": [
+  {
+   "name": "Quartier Art déco",
+   "c": "culture",
+   "why": "La plus grande concentration de bâtiments Art déco au monde, à deux rues de la plage.",
+   "dur": "1 h 30",
+   "when": "Lever du soleil ou soir"
+  },
+  {
+   "name": "Plage de South Pointe",
+   "c": "eau",
+   "why": "Un parc ombragé, une jetée et les paquebots qui passent à quelques dizaines de mètres.",
+   "dur": "2 h",
+   "when": "Matin ou fin de journée"
+  },
+  {
+   "name": "Wynwood Walls",
+   "c": "culture",
+   "why": "Des fresques signées par de grands noms, renouvelées régulièrement.",
+   "dur": "2 h",
+   "when": "Après-midi"
+  },
+  {
+   "name": "Little Havana",
+   "c": "culture",
+   "why": "Le cœur cubain de la ville, vivant même un dimanche matin.",
+   "dur": "2 h",
+   "when": "Matin"
+  },
+  {
+   "name": "Villa Vizcaya",
+   "c": "culture",
+   "why": "Un palais de 1916 et ses jardins à l'italienne, plantés face à la mangrove.",
+   "dur": "2 h",
+   "when": "Matin, sauf mardi"
+  },
+  {
+   "name": "Key Biscayne",
+   "c": "nature",
+   "why": "Un phare de 1825 et une plage sans immeubles, à vingt minutes du centre.",
+   "dur": "demi-journée",
+   "when": "Matin"
+  },
+  {
+   "name": "Match des Marlins",
+   "c": "fun",
+   "why": "Une vraie soirée américaine, au frais même un soir d'orage.",
+   "dur": "3 h",
+   "when": "Soir de match"
+  },
+  {
+   "name": "Croisière sur la baie",
+   "c": "eau",
+   "why": "Le meilleur point de vue sur les tours et sur les villas de Star Island.",
+   "dur": "1 h 30",
+   "when": "Coucher du soleil"
+  },
+  {
+   "name": "Snorkeling à John Pennekamp",
+   "c": "eau",
+   "why": "Le seul récif corallien vivant de la partie continentale du pays, avec poissons et tortues.",
+   "dur": "demi-journée",
+   "when": "Matin"
+  },
+  {
+   "name": "Tarpons chez Robbie's",
+   "c": "fun",
+   "why": "On nourrit à la main des poissons de plus d'un mètre. Gare aux pélicans.",
+   "dur": "45 min",
+   "when": "Journée"
+  },
+  {
+   "name": "Bahia Honda",
+   "c": "eau",
+   "why": "Du vrai sable et une eau peu profonde, ce qui est rare dans les Keys.",
+   "dur": "2 h",
+   "when": "Après-midi"
+  },
+  {
+   "name": "Coucher de soleil à Mallory Square",
+   "c": "soir",
+   "why": "Un rituel quotidien depuis les années 1960, gratuit et différent chaque soir.",
+   "dur": "1 h 30",
+   "when": "Coucher du soleil"
+  },
+  {
+   "name": "Maison d'Hemingway",
+   "c": "culture",
+   "why": "Il y a écrit une bonne partie de son œuvre, et une soixantaine de chats y vivent encore.",
+   "dur": "1 h",
+   "when": "Matin"
+  },
+  {
+   "name": "Dry Tortugas",
+   "c": "nature",
+   "why": "Un des parcs nationaux les moins accessibles du pays, avec du snorkeling au pied du fort.",
+   "dur": "journée",
+   "when": "Départ tôt le matin"
+  },
+  {
+   "name": "Big Cypress",
+   "c": "nature",
+   "why": "Des alligators sauvages à quelques mètres, derrière une rambarde, sans rien payer.",
+   "dur": "30 min",
+   "when": "Matin"
+  },
+  {
+   "name": "Airboat à Everglades City",
+   "c": "fun",
+   "why": "L'engin emblématique des Everglades, ici dans les mangroves plutôt que dans les herbes.",
+   "dur": "1 h",
+   "when": "Milieu de journée"
+  },
+  {
+   "name": "Shark Valley à vélo",
+   "c": "nature",
+   "why": "Une tour d'observation à mi-parcours domine tout le marais. Très chaud en août.",
+   "dur": "3 h",
+   "when": "Tôt le matin"
+  },
+  {
+   "name": "Big Cypress Bend",
+   "c": "nature",
+   "why": "Une des dernières forêts de vieux cyprès de Floride, parfois avec un alligator au bout.",
+   "dur": "45 min",
+   "when": "Journée"
+  },
+  {
+   "name": "Plage de Naples",
+   "c": "eau",
+   "why": "Une dizaine de kilomètres de sable public face au couchant, bordés de villas.",
+   "dur": "2 h",
+   "when": "Coucher du soleil"
+  }
+ ]
+}

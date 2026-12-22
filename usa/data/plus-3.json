@@ -1,0 +1,897 @@
+{
+ "new": [
+  {
+   "s": "nola",
+   "c": "culture",
+   "top": 0,
+   "name": "Africatown et le Clotilda",
+   "lat": 30.7376,
+   "lng": -88.0597,
+   "addr": "2465 Winbush St, Mobile, AL 36610",
+   "txt": "Une exposition sur le Clotilda, dernier navire négrier arrivé aux États-Unis, et sur les descendants de ses captifs qui vivent encore dans le quartier.",
+   "why": "L'épave n'a été identifiée qu'en 2019 : une histoire encore vivante, racontée sur place.",
+   "price": "15 $",
+   "dur": "1 h",
+   "when": "Mercredi, avant 16 h",
+   "route": true,
+   "q": "Africatown Heritage House, Mobile, Alabama",
+   "wiki": "",
+   "src": [
+    "https://clotilda.com/visit/"
+   ]
+  },
+  {
+   "s": "nola",
+   "c": "food",
+   "top": 0,
+   "name": "Burger chez Callaghan's, Mobile",
+   "lat": 30.6797,
+   "lng": -88.0577,
+   "addr": "916 Charleston St, Mobile, AL 36604",
+   "txt": "Un petit pub irlandais de quartier, connu pour son burger. Souvent de la musique le soir.",
+   "why": "Le bon arrêt déjeuner après l'USS Alabama, dans un quartier de vieilles maisons.",
+   "price": "",
+   "dur": "1 h",
+   "when": "Déjeuner",
+   "route": true,
+   "q": "Callaghan's Irish Social Club, Mobile, Alabama",
+   "wiki": "",
+   "src": [
+    "https://www.mobile.org/listing/callaghans-irish-social-club/302/",
+    "https://mobilebaymag.com/the-story-of-callaghans-irish-social-club"
+   ]
+  },
+  {
+   "s": "nola",
+   "c": "culture",
+   "top": 0,
+   "name": "Musée Walter Anderson",
+   "lat": 30.4106,
+   "lng": -88.8275,
+   "addr": "510 Washington Ave, Ocean Springs, MS 39564",
+   "txt": "Les aquarelles d'un peintre qui partait en barque sur les îles du golfe, et la petite pièce qu'il avait couverte de fresques en secret.",
+   "why": "La pièce peinte n'a été découverte qu'après sa mort, en 1965.",
+   "price": "12 $",
+   "dur": "1 h",
+   "when": "11 h à 17 h",
+   "route": true,
+   "q": "Walter Anderson Museum of Art, Ocean Springs",
+   "wiki": "Walter Anderson Museum of Art",
+   "src": [
+    "https://www.walterandersonmuseum.org/visit"
+   ]
+  },
+  {
+   "s": "nola",
+   "c": "food",
+   "top": 0,
+   "name": "Barbecue à The Shed",
+   "lat": 30.4487,
+   "lng": -88.7557,
+   "addr": "7501 MS-57, Ocean Springs, MS 39565",
+   "txt": "Côtes de porc et brisket fumés, servis dans une grande cabane de bric et de broc au bord d'un bayou.",
+   "why": "À deux minutes de l'autoroute, et bien plus de caractère qu'une aire de repos.",
+   "price": "",
+   "dur": "1 h",
+   "when": "10 h à 21 h",
+   "route": true,
+   "q": "The Shed Barbeque and Blues Joint, Ocean Springs",
+   "wiki": "",
+   "src": [
+    "https://www.gulfcoast.org/listings/the-shed-barbeque-%2526-blues-joint/4256/",
+    "https://www.theshedbbq.com/"
+   ]
+  },
+  {
+   "s": "nola",
+   "c": "food",
+   "top": 1,
+   "name": "Déjeuner chez Dooky Chase",
+   "lat": 29.9682,
+   "lng": -90.0785,
+   "addr": "2301 Orleans Ave, New Orleans, LA 70119",
+   "txt": "Poulet frit, gombo et haricots rouges dans la grande maison de la cuisine créole noire, à Tremé. Réservez.",
+   "why": "Les militants des droits civiques s'y réunissaient dans les années 1950 et 1960.",
+   "price": "",
+   "dur": "1 h 30",
+   "when": "Jeudi ou vendredi midi, vendredi soir",
+   "route": false,
+   "q": "Dooky Chase's Restaurant, New Orleans",
+   "wiki": "Dooky Chase's Restaurant",
+   "src": [
+    "https://www.dookychaserestaurants.com/"
+   ]
+  },
+  {
+   "s": "nola",
+   "c": "food",
+   "top": 0,
+   "name": "Po-boy à la Parkway Bakery",
+   "lat": 29.9749,
+   "lng": -90.0871,
+   "addr": "538 Hagan Ave, New Orleans, LA 70119",
+   "txt": "Le sandwich de la ville : crevettes frites ou rôti de bœuf en sauce, à manger dehors près du Bayou St. John.",
+   "why": "Une adresse d'habitués, à combiner avec City Park tout proche.",
+   "price": "",
+   "dur": "1 h",
+   "when": "Mercredi au dimanche, 10 h à 18 h",
+   "route": false,
+   "q": "Parkway Bakery and Tavern, New Orleans",
+   "wiki": "",
+   "src": [
+    "https://parkwaypoorboys.com/"
+   ]
+  },
+  {
+   "s": "nola",
+   "c": "food",
+   "top": 0,
+   "name": "Déjeuner au Commander's Palace",
+   "lat": 29.9287,
+   "lng": -90.0843,
+   "addr": "1403 Washington Ave, New Orleans, LA 70130",
+   "txt": "La grande table créole du Garden District. Chemise à col et chaussures fermées pour les hommes, pas de short ni de tee-shirt.",
+   "why": "Au déjeuner, le martini est à 25 cents : le bon moment pour s'offrir l'adresse.",
+   "price": "",
+   "dur": "2 h",
+   "when": "Jeudi ou vendredi, dès 11 h 30",
+   "route": false,
+   "q": "Commander's Palace, New Orleans",
+   "wiki": "Commander's Palace",
+   "src": [
+    "https://www.commanderspalace.com/",
+    "https://www.commanderspalace.com/about"
+   ]
+  },
+  {
+   "s": "nola",
+   "c": "food",
+   "top": 0,
+   "name": "Muffuletta de Central Grocery",
+   "lat": 29.9587,
+   "lng": -90.061,
+   "addr": "923 Decatur St, New Orleans, LA 70116",
+   "txt": "Un énorme sandwich rond à la charcuterie italienne et à la salade d'olives, à emporter sur les quais. Une moitié suffit souvent.",
+   "why": "L'épicerie sicilienne à qui l'on attribue l'invention de la muffuletta.",
+   "price": "",
+   "dur": "30 min",
+   "when": "9 h à 17 h",
+   "route": false,
+   "q": "Central Grocery and Deli, New Orleans",
+   "wiki": "Central Grocery",
+   "src": [
+    "https://www.centralgrocery.com/"
+   ]
+  },
+  {
+   "s": "nola",
+   "c": "food",
+   "top": 0,
+   "name": "Glace pilée chez Hansen's",
+   "lat": 29.9169,
+   "lng": -90.1058,
+   "addr": "4801 Tchoupitoulas St, New Orleans, LA 70115",
+   "txt": "Un sno-ball : de la glace rasée comme de la neige, avec des sirops maison. Prévoyez un peu de file et vérifiez l'horaire du jour.",
+   "why": "La machine de la famille date de 1939. Rien de mieux contre la chaleur d'août.",
+   "price": "",
+   "dur": "45 min",
+   "when": "Après-midi, fermé le lundi",
+   "route": false,
+   "q": "Hansen's Sno-Bliz, New Orleans",
+   "wiki": "Hansen's Sno-Bliz",
+   "src": [
+    "https://en.wikipedia.org/wiki/Hansen%27s_Sno-Bliz",
+    "https://www.findglocal.com/US/New-Orleans/24088425668/Hansen's-Sno-Bliz"
+   ]
+  },
+  {
+   "s": "nola",
+   "c": "soir",
+   "top": 1,
+   "name": "Soirée au Bacchanal",
+   "lat": 29.9615,
+   "lng": -90.0326,
+   "addr": "600 Poland Ave, New Orleans, LA 70117",
+   "txt": "On choisit une bouteille et du fromage dans la cave, puis on s'installe dans la cour éclairée de guirlandes, avec un groupe de jazz.",
+   "why": "La soirée la plus agréable du quartier de Bywater, loin de la foule de Bourbon Street.",
+   "price": "",
+   "dur": "2 h",
+   "when": "Fin de journée",
+   "route": false,
+   "q": "Bacchanal Fine Wine and Spirits, New Orleans",
+   "wiki": "",
+   "src": [
+    "https://www.bacchanalwine.com/"
+   ]
+  },
+  {
+   "s": "nola",
+   "c": "fun",
+   "top": 1,
+   "name": "Bowling et zydeco au Rock'n'Bowl",
+   "lat": 29.9612,
+   "lng": -90.1138,
+   "addr": "3016 S Carrollton Ave, New Orleans, LA 70118",
+   "txt": "Des pistes de bowling d'un côté, un orchestre et une piste de danse de l'autre. Le jeudi est la soirée zydeco.",
+   "why": "Votre jeudi sur place tombe le bon soir, et l'on y danse sans savoir danser.",
+   "price": "",
+   "dur": "2 à 3 h",
+   "when": "Jeudi soir",
+   "route": false,
+   "q": "Rock'n'Bowl, New Orleans",
+   "wiki": "Rock n' Bowl",
+   "src": [
+    "https://www.rocknbowl.com/",
+    "https://www.rocknbowl.com/new-orleans"
+   ]
+  },
+  {
+   "s": "nola",
+   "c": "soir",
+   "top": 0,
+   "name": "Concert gratuit au Tipitina's",
+   "lat": 29.9175,
+   "lng": -90.1013,
+   "addr": "501 Napoleon Ave, New Orleans, LA 70115",
+   "txt": "L'été, la salle ouvre gratuitement le vendredi pour des groupes locaux, sans réservation. Dès 21 ans. Programme 2027 à confirmer.",
+   "why": "La salle mythique du funk local. En 2026, la série allait de mai à début septembre.",
+   "price": "Gratuit",
+   "dur": "3 h",
+   "when": "Vendredi, dès 20 h",
+   "route": false,
+   "q": "Tipitina's, New Orleans",
+   "wiki": "Tipitina's",
+   "src": [
+    "https://wwoz.org/blog/1357346",
+    "https://www.neworleans.com/articles/post/tipitinas-free-fridays-concert-series-2026/"
+   ]
+  },
+  {
+   "s": "nola",
+   "c": "soir",
+   "top": 0,
+   "name": "Le jeudi au Vaughan's Lounge",
+   "lat": 29.9645,
+   "lng": -90.0362,
+   "addr": "4229 Dauphine St, New Orleans, LA 70117",
+   "txt": "Un petit bar de Bywater où Corey Henry et son groupe jouent un funk à cuivres, tard dans la soirée. Programme à vérifier.",
+   "why": "Un vrai bar de quartier, avec les musiciens à un mètre de vous.",
+   "price": "",
+   "dur": "2 h",
+   "when": "Jeudi, vers 22 h 30",
+   "route": false,
+   "q": "Vaughan's Lounge, New Orleans",
+   "wiki": "",
+   "src": [
+    "https://www.wwoz.org/organizations/vaughans-lounge",
+    "https://www.frommers.com/destinations/new-orleans/nightlife/vaughans-lounge"
+   ]
+  },
+  {
+   "s": "nola",
+   "c": "culture",
+   "top": 0,
+   "name": "Backstreet Cultural Museum",
+   "lat": 29.965,
+   "lng": -90.0689,
+   "addr": "1531 St. Philip St, New Orleans, LA 70116",
+   "txt": "Les costumes de perles et de plumes des Mardi Gras Indians, les fanfares et les funérailles en jazz, à Tremé.",
+   "why": "Pour comprendre les traditions noires de la ville avant d'aller écouter ses fanfares.",
+   "price": "25 $",
+   "dur": "1 h",
+   "when": "Mardi au samedi, 10 h à 16 h",
+   "route": false,
+   "q": "Backstreet Cultural Museum, New Orleans",
+   "wiki": "Backstreet Cultural Museum",
+   "src": [
+    "https://www.backstreetmuseum.org/"
+   ]
+  },
+  {
+   "s": "nola",
+   "c": "culture",
+   "top": 0,
+   "name": "Cimetière St. Louis n° 1",
+   "lat": 29.9594,
+   "lng": -90.0714,
+   "addr": "Départ : 501 Basin St, New Orleans, LA 70112",
+   "txt": "Un dédale de tombeaux hors sol de 1789, dont celui attribué à la prêtresse vaudou Marie Laveau. Visite guidée obligatoire.",
+   "why": "Le plus ancien cimetière encore debout de la ville, fermé aux visiteurs sans guide.",
+   "price": "dès 29 $",
+   "dur": "1 h",
+   "when": "Matin, avant la chaleur",
+   "route": false,
+   "q": "St. Louis Cemetery No. 1, New Orleans",
+   "wiki": "Saint Louis Cemetery",
+   "src": [
+    "https://cemeterytourneworleans.com/"
+   ]
+  },
+  {
+   "s": "nola",
+   "c": "eau",
+   "top": 0,
+   "name": "Kayak sur le Bayou St. John",
+   "lat": 29.978,
+   "lng": -90.088,
+   "addr": "Bayou St. John, New Orleans, LA 70119",
+   "txt": "Deux heures de kayak guidé en pleine ville, entre maisons créoles et City Park. Sur réservation, lieu de rendez-vous communiqué ensuite.",
+   "why": "Le quartier vu depuis l'eau, à un rythme tranquille, accessible aux débutants.",
+   "price": "55 $",
+   "dur": "2 h",
+   "when": "Matin",
+   "route": false,
+   "q": "Kayak-iti-Yat, Bayou St. John, New Orleans",
+   "wiki": "",
+   "src": [
+    "https://kayakitiyat.com/kayak-tours/"
+   ]
+  },
+  {
+   "s": "nola",
+   "c": "culture",
+   "top": 0,
+   "name": "Sazerac House",
+   "lat": 29.952,
+   "lng": -90.0673,
+   "addr": "101 Magazine St, New Orleans, LA 70130",
+   "txt": "Trois étages sur l'histoire du cocktail local, avec dégustations offertes dès 21 ans. Réservez un créneau.",
+   "why": "Climatisé, gratuit et bien fait : l'abri idéal pendant l'orage de l'après-midi.",
+   "price": "Gratuit",
+   "dur": "1 h 30",
+   "when": "11 h à 18 h, dernière visite 16 h 45",
+   "route": false,
+   "q": "The Sazerac House, New Orleans",
+   "wiki": "",
+   "src": [
+    "https://www.sazerachouse.com/",
+    "https://www.sazerachouse.com/tours-and-tastings"
+   ]
+  },
+  {
+   "s": "bayou",
+   "c": "eau",
+   "top": 1,
+   "name": "Kayak dans les cyprès de Manchac",
+   "lat": 30.107,
+   "lng": -90.437,
+   "addr": "Manchac Swamp, près de LaPlace, LA",
+   "txt": "Deux heures et demie de kayak guidé sous les cyprès et les tupelos, avec hérons et parfois des alligators. Réservez le départ de 9 h.",
+   "why": "On quitte la ville par ce marais, avec le temps d'atteindre la Whitney avant 15 h.",
+   "price": "65 $",
+   "dur": "2 h 30",
+   "when": "Samedi matin",
+   "route": true,
+   "q": "New Orleans Kayak Swamp Tours, Manchac Swamp",
+   "wiki": "",
+   "src": [
+    "https://neworleanskayakswamptours.com/tours/swamp-kayak-tours/manchac-mystic-kayak-tour/"
+   ]
+  },
+  {
+   "s": "bayou",
+   "c": "culture",
+   "top": 0,
+   "name": "Laura Plantation",
+   "lat": 30.0083,
+   "lng": -90.7252,
+   "addr": "2247 LA-18, Vacherie, LA 70090",
+   "txt": "Visite guidée d'une maison créole de 1805 et de ses cases d'esclaves, à travers l'histoire d'une famille francophone.",
+   "why": "Le récit d'une famille créole francophone, très différent des plantations de cinéma.",
+   "price": "",
+   "dur": "1 h 15",
+   "when": "Dès 10 h, départs toutes les 40 min",
+   "route": true,
+   "q": "Laura Plantation, Vacherie",
+   "wiki": "Laura Plantation",
+   "src": [
+    "https://www.lauraplantation.com/",
+    "https://en.wikipedia.org/wiki/Laura_Plantation"
+   ]
+  },
+  {
+   "s": "bayou",
+   "c": "culture",
+   "top": 0,
+   "name": "Oak Alley et ses chênes",
+   "lat": 30.0043,
+   "lng": -90.7759,
+   "addr": "3645 LA-18, Vacherie, LA 70090",
+   "txt": "Une allée de 28 chênes plantés au XVIIIe siècle, qui mène à une maison à colonnes. Une exposition est consacrée aux esclaves.",
+   "why": "L'image la plus célèbre de la Louisiane, à voir après la Whitney pour en saisir l'envers.",
+   "price": "dès 27 $",
+   "dur": "1 h 30",
+   "when": "8 h 30 à 16 h 45",
+   "route": true,
+   "q": "Oak Alley Plantation, Vacherie",
+   "wiki": "Oak Alley Plantation",
+   "src": [
+    "https://www.oakalleyplantation.org/"
+   ]
+  },
+  {
+   "s": "bayou",
+   "c": "fun",
+   "top": 0,
+   "name": "Mike, le tigre du campus",
+   "lat": 30.4134,
+   "lng": -91.185,
+   "addr": "North Stadium Dr, Baton Rouge, LA 70803",
+   "txt": "Un vrai tigre, mascotte de l'université LSU, dans un grand enclos face au stade de football. Visible la plupart des jours.",
+   "why": "Une bizarrerie très américaine, à quelques minutes de l'autoroute.",
+   "price": "Gratuit",
+   "dur": "30 min",
+   "when": "Fin d'après-midi",
+   "route": true,
+   "q": "Mike the Tiger Habitat, Baton Rouge",
+   "wiki": "Mike the Tiger Habitat",
+   "src": [
+    "https://lsu.edu/mikethetiger/hours.php",
+    "https://www.mikethetiger.com/"
+   ]
+  },
+  {
+   "s": "bayou",
+   "c": "soir",
+   "top": 1,
+   "name": "Dîner cajun dansant chez Randol's",
+   "lat": 30.2752,
+   "lng": -91.9035,
+   "addr": "325 W Mills Ave, Breaux Bridge, LA 70517",
+   "txt": "Étouffée, crabe et poisson frit pendant qu'un groupe cajun joue et que les habitués se lèvent pour danser.",
+   "why": "Musique en direct le vendredi et le samedi : idéal avant La Poussière.",
+   "price": "",
+   "dur": "2 h",
+   "when": "Samedi, dès 17 h",
+   "route": false,
+   "q": "Randol's Restaurant, Breaux Bridge",
+   "wiki": "",
+   "src": [
+    "https://www.randols.com/"
+   ]
+  },
+  {
+   "s": "bayou",
+   "c": "food",
+   "top": 0,
+   "name": "Boudin chez Poche's",
+   "lat": 30.319,
+   "lng": -91.9025,
+   "addr": "3015 Main Hwy, Breaux Bridge, LA 70517",
+   "txt": "Boucherie et cantine cajun depuis 1962 : boudin chaud, couenne grillée et assiettes du jour en sauce.",
+   "why": "Le petit déjeuner local avant le bateau : ouvert dès 6 h le dimanche.",
+   "price": "",
+   "dur": "45 min",
+   "when": "Dimanche, 6 h à 18 h",
+   "route": false,
+   "q": "Poche's Market and Restaurant, Breaux Bridge",
+   "wiki": "",
+   "src": [
+    "https://www.poches.com/contact/",
+    "https://www.poches.com/"
+   ]
+  },
+  {
+   "s": "bayou",
+   "c": "food",
+   "top": 0,
+   "name": "Cracklins au Best Stop, Scott",
+   "lat": 30.2545,
+   "lng": -92.0935,
+   "addr": "615 Hwy 93 N, Scott, LA 70583",
+   "txt": "Une épicerie de bord de route où l'on achète boudin et cracklins brûlants, à manger sur le capot de la voiture.",
+   "why": "Scott se dit capitale mondiale du boudin, et la boutique est près de l'autoroute de Houston.",
+   "price": "",
+   "dur": "20 min",
+   "when": "Dimanche, 6 h à 18 h",
+   "route": true,
+   "q": "The Best Stop Supermarket, Scott, Louisiana",
+   "wiki": "",
+   "src": [
+    "https://www.beststopinscott.com/",
+    "https://www.beststopinscott.com/contact/"
+   ]
+  },
+  {
+   "s": "bayou",
+   "c": "culture",
+   "top": 1,
+   "name": "Village de Vermilionville",
+   "lat": 30.2153,
+   "lng": -91.9947,
+   "addr": "300 Fisher Rd, Lafayette, LA 70501",
+   "txt": "Maisons acadiennes, artisans et musiciens au bord du bayou. Certains dimanches, bal cajun ou zydeco l'après-midi.",
+   "why": "L'histoire des Acadiens chassés du Canada, racontée là où leur langue survit encore.",
+   "price": "12 $",
+   "dur": "1 h 30",
+   "when": "Dimanche, 10 h à 16 h",
+   "route": true,
+   "q": "Vermilionville Historic Village, Lafayette",
+   "wiki": "Vermilionville Historic Village",
+   "src": [
+    "https://bayouvermiliondistrict.org/Vermilionville"
+   ]
+  },
+  {
+   "s": "bayou",
+   "c": "culture",
+   "top": 0,
+   "name": "St. Martinville et Évangéline",
+   "lat": 30.1339,
+   "lng": -91.8267,
+   "addr": "1200 N Main St, St. Martinville, LA 70582",
+   "txt": "Une maison créole et une ferme acadienne reconstituée sous de grands chênes, à vingt minutes au sud de Breaux Bridge.",
+   "why": "La ville de la légende d'Évangéline, symbole de l'exil des Acadiens.",
+   "price": "6 $",
+   "dur": "1 h",
+   "when": "9 h à 17 h",
+   "route": false,
+   "q": "Longfellow-Evangeline State Historic Site, St. Martinville",
+   "wiki": "Longfellow-Evangeline State Historic Site",
+   "src": [
+    "https://www.lastateparks.com/historic-sites/longfellow-evangeline-state-historic-site"
+   ]
+  },
+  {
+   "s": "houston",
+   "c": "food",
+   "top": 0,
+   "name": "Steamboat Bill's, Lake Charles",
+   "lat": 30.237,
+   "lng": -93.229,
+   "addr": "1004 N Lakeshore Dr, Lake Charles, LA 70601",
+   "txt": "Une grande cantine de fruits de mer : crevettes, crabe et petits pains frits farcis à l'étouffée.",
+   "why": "Le dernier repas de Louisiane, au bord du lac et tout près de l'autoroute.",
+   "price": "",
+   "dur": "1 h",
+   "when": "Dimanche midi",
+   "route": true,
+   "q": "Steamboat Bill's on the Lake, Lake Charles",
+   "wiki": "",
+   "src": [
+    "https://www.explorelouisiana.com/la-dining/steamboat-bills",
+    "https://www.visitlakecharles.org/blog/post/lake-charles-bucket-list/"
+   ]
+  },
+  {
+   "s": "houston",
+   "c": "fun",
+   "top": 0,
+   "name": "Gator Country, Beaumont",
+   "lat": 29.953,
+   "lng": -94.262,
+   "addr": "21159 FM 365, Beaumont, TX 77705",
+   "txt": "Un refuge pour alligators géants capturés chez des particuliers. On les nourrit, et l'on peut entrer dans l'eau avec de jeunes spécimens.",
+   "why": "Le Texas dans toute sa démesure, juste à une sortie de l'autoroute.",
+   "price": "",
+   "dur": "1 h 30",
+   "when": "Tous les jours, 10 h à 17 h",
+   "route": true,
+   "q": "Gator Country, Beaumont, Texas",
+   "wiki": "",
+   "src": [
+    "https://gatorrescue.com/"
+   ]
+  },
+  {
+   "s": "houston",
+   "c": "culture",
+   "top": 0,
+   "name": "Monument de San Jacinto",
+   "lat": 29.7499,
+   "lng": -95.0807,
+   "addr": "One Monument Circle, La Porte, TX 77571",
+   "txt": "Une colonne de 173 m surmontée d'une étoile, sur le champ de bataille où le Texas a gagné son indépendance. Vue depuis le sommet.",
+   "why": "Plus haut que l'obélisque de Washington, avec vue sur les raffineries et le port.",
+   "price": "14 $",
+   "dur": "1 h",
+   "when": "Horaire du dimanche à vérifier",
+   "route": true,
+   "q": "San Jacinto Monument, La Porte, Texas",
+   "wiki": "San Jacinto Monument",
+   "src": [
+    "https://www.sanjacinto-museum.org/visit/admission/",
+    "https://en.wikipedia.org/wiki/San_Jacinto_Monument"
+   ]
+  },
+  {
+   "s": "houston",
+   "c": "fun",
+   "top": 0,
+   "name": "Buc-ee's, Baytown",
+   "lat": 29.7979,
+   "lng": -94.984,
+   "addr": "4080 East Fwy, Baytown, TX 77521",
+   "txt": "Une station-service grande comme un hypermarché : brisket tranché devant vous, beignets de maïs au caramel et castor en peluche.",
+   "why": "Une institution texane, et l'arrêt essence le plus dépaysant du voyage.",
+   "price": "",
+   "dur": "30 min",
+   "when": "Dimanche, sur la route",
+   "route": true,
+   "q": "Buc-ee's, Baytown, Texas",
+   "wiki": "",
+   "src": [
+    "https://buc-ees.com/locations/"
+   ]
+  },
+  {
+   "s": "houston",
+   "c": "culture",
+   "top": 1,
+   "name": "Skyspace de James Turrell",
+   "lat": 29.7169,
+   "lng": -95.4012,
+   "addr": "Suzanne Deal Booth Centennial Pavilion, Rice University, Houston, TX 77005",
+   "txt": "On s'assoit sous un toit percé, et la lumière change la couleur du ciel pendant 40 minutes. Début dix minutes avant le coucher du soleil.",
+   "why": "Une œuvre majeure, rouverte en septembre 2026 avec un éclairage entièrement refait.",
+   "price": "Gratuit",
+   "dur": "1 h",
+   "when": "Coucher du soleil, vers 20 h",
+   "route": false,
+   "q": "James Turrell Twilight Epiphany Skyspace, Rice University",
+   "wiki": "",
+   "src": [
+    "https://news.rice.edu/news/2026/james-turrells-twilight-epiphany-skyspace-anchor-rice-public-art-collection-reopens-sept"
+   ]
+  },
+  {
+   "s": "houston",
+   "c": "culture",
+   "top": 0,
+   "name": "La Cistern de Buffalo Bayou",
+   "lat": 29.7622,
+   "lng": -95.3765,
+   "addr": "105-B Sabine St, Houston, TX 77007",
+   "txt": "Un réservoir d'eau souterrain de 1926, vidé et transformé en lieu d'art. Réservez, dernière entrée à 17 h 15, fermé lundi et mardi.",
+   "why": "Une forêt de colonnes dans le noir et un écho interminable, au frais.",
+   "price": "",
+   "dur": "45 min",
+   "when": "Dimanche, avant 17 h 15",
+   "route": false,
+   "q": "Buffalo Bayou Park Cistern, Houston",
+   "wiki": "",
+   "src": [
+    "https://buffalobayou.org/location/the-cistern/",
+    "https://buffalobayou.org/tours/"
+   ]
+  },
+  {
+   "s": "houston",
+   "c": "food",
+   "top": 1,
+   "name": "Fajitas chez Ninfa's",
+   "lat": 29.7561,
+   "lng": -95.3416,
+   "addr": "2704 Navigation Blvd, Houston, TX 77003",
+   "txt": "Fajitas de bœuf grillées, tortillas faites sous vos yeux et margaritas, dans le restaurant d'origine de 1973.",
+   "why": "C'est ici que les fajitas sont devenues un classique de Houston.",
+   "price": "",
+   "dur": "1 h 30",
+   "when": "Dimanche soir, jusqu'à 22 h",
+   "route": false,
+   "q": "The Original Ninfa's on Navigation, Houston",
+   "wiki": "Ninfa's",
+   "src": [
+    "http://ninfas.com/",
+    "https://en.wikipedia.org/wiki/The_Original_Ninfa's_on_Navigation"
+   ]
+  },
+  {
+   "s": "houston",
+   "c": "food",
+   "top": 0,
+   "name": "Barbecue à The Pit Room",
+   "lat": 29.7343,
+   "lng": -95.3932,
+   "addr": "1201 Richmond Ave, Houston, TX 77006",
+   "txt": "Brisket fumé, saucisses et tacos dans des tortillas à la graisse de bœuf, avec une grande terrasse.",
+   "why": "Ouvert le dimanche soir et le lundi, quand beaucoup de bons barbecues ferment.",
+   "price": "",
+   "dur": "1 h",
+   "when": "Tous les jours, 11 h à 21 h",
+   "route": false,
+   "q": "The Pit Room, Richmond Avenue, Houston",
+   "wiki": "",
+   "src": [
+    "https://www.thepitroombbq.com/"
+   ]
+  },
+  {
+   "s": "houston",
+   "c": "food",
+   "top": 0,
+   "name": "Crawfish & Noodles",
+   "lat": 29.7047,
+   "lng": -95.573,
+   "addr": "11360 Bellaire Blvd, Ste 990, Houston, TX 77072",
+   "txt": "La cuisine viet-cajun : crabe bleu au beurre d'ail et nouilles sautées. L'écrevisse fraîche n'est plus de saison en août.",
+   "why": "Un mélange né chez les Vietnamiens du golfe, que l'on trouve surtout à Houston.",
+   "price": "",
+   "dur": "1 h 30",
+   "when": "Dimanche soir",
+   "route": false,
+   "q": "Crawfish & Noodles, Bellaire Blvd, Houston",
+   "wiki": "Crawfish & Noodles",
+   "src": [
+    "https://www.crawfishandnoodles.com/",
+    "https://www.houstoniamag.com/businesses/crawfish-and-noodles"
+   ]
+  },
+  {
+   "s": "houston",
+   "c": "soir",
+   "top": 1,
+   "name": "Cocktails à l'Anvil",
+   "lat": 29.7443,
+   "lng": -95.3908,
+   "addr": "1424 Westheimer Rd, Houston, TX 77006",
+   "txt": "Le bar à cocktails de référence de Montrose, connu pour sa liste de cent classiques à explorer.",
+   "why": "Ouvert le dimanche jusqu'à 2 h, à pied de nombreux logements de Montrose.",
+   "price": "",
+   "dur": "1 h 30",
+   "when": "Dimanche soir",
+   "route": false,
+   "q": "Anvil Bar & Refuge, Houston",
+   "wiki": "",
+   "src": [
+    "https://www.anvilhouston.com/"
+   ]
+  },
+  {
+   "s": "houston",
+   "c": "fun",
+   "top": 0,
+   "name": "Montagnes russes de Kemah",
+   "lat": 29.5463,
+   "lng": -95.0173,
+   "addr": "Kemah Boardwalk, Kemah, TX 77565",
+   "txt": "Un parc de manèges au bord de la baie, avec le Boardwalk Bullet, des montagnes russes en bois de 29 m lancées à 82 km/h.",
+   "why": "À dix minutes de la NASA, pour finir le lundi avec le vent de la baie.",
+   "price": "environ 30 $",
+   "dur": "2 h",
+   "when": "Lundi, après la NASA",
+   "route": true,
+   "q": "Boardwalk Bullet, Kemah Boardwalk",
+   "wiki": "Boardwalk Bullet",
+   "src": [
+    "https://www.kemahboardwalk.com/rides-and-amusements",
+    "https://en.wikipedia.org/wiki/Boardwalk_Bullet"
+   ]
+  }
+ ],
+ "existing": [
+  {
+   "name": "Cuirassé USS Alabama",
+   "c": "culture",
+   "why": "On circule librement des tourelles aux couchettes, puis dans un sous-marin.",
+   "dur": "2 h",
+   "when": "Tous les jours, dernier billet à 16 h"
+  },
+  {
+   "name": "French Quarter",
+   "c": "culture",
+   "why": "Le cœur colonial de la ville, encore calme avant 9 h.",
+   "dur": "2 à 3 h",
+   "when": "Tôt le matin"
+  },
+  {
+   "name": "Jazz sur Frenchmen Street",
+   "c": "soir",
+   "why": "On passe d'un club à l'autre à pied, avec des musiciens locaux chaque soir.",
+   "dur": "3 h",
+   "when": "Soir, dès 20 h"
+  },
+  {
+   "name": "Preservation Hall",
+   "c": "soir",
+   "why": "Un jazz joué presque sans micro, à quelques mètres du public.",
+   "dur": "1 h",
+   "when": "Soir"
+  },
+  {
+   "name": "Musée de la Seconde Guerre mondiale",
+   "c": "culture",
+   "why": "Le récit américain du Débarquement, parlant pour un visiteur français.",
+   "dur": "demi-journée",
+   "when": "Après-midi, pendant l'orage"
+  },
+  {
+   "name": "Garden District en tramway",
+   "c": "culture",
+   "why": "Un tramway historique et des demeures à colonnes pour le prix d'un ticket.",
+   "dur": "2 h",
+   "when": "Matin"
+  },
+  {
+   "name": "City Park",
+   "c": "nature",
+   "why": "Certains chênes ont plusieurs siècles et donnent une ombre bienvenue.",
+   "dur": "2 h",
+   "when": "Matin ou fin de journée"
+  },
+  {
+   "name": "Croisière sur le Mississippi",
+   "c": "eau",
+   "why": "Le Natchez est un vrai bateau à vapeur, avec sa salle des machines ouverte.",
+   "dur": "2 h",
+   "when": "Fin de journée"
+  },
+  {
+   "name": "Jean Lafitte, Barataria",
+   "c": "nature",
+   "why": "Des alligators et des cyprès vus à pied, sans prendre de bateau.",
+   "dur": "2 h",
+   "when": "Matin"
+  },
+  {
+   "name": "Whitney Plantation",
+   "c": "culture",
+   "why": "L'un des rares sites de la région consacrés d'abord aux personnes esclaves.",
+   "dur": "2 h",
+   "when": "Samedi, avant 15 h"
+  },
+  {
+   "name": "Marais de l'Atchafalaya",
+   "c": "eau",
+   "why": "Un labyrinthe de cyprès que l'on ne comprend vraiment que depuis l'eau.",
+   "dur": "1 h 30",
+   "when": "Dimanche matin"
+  },
+  {
+   "name": "Bal cajun à La Poussière",
+   "c": "soir",
+   "why": "On y danse depuis 1955, et l'on vous invitera sans doute sur la piste.",
+   "dur": "2 à 3 h",
+   "when": "Samedi soir"
+  },
+  {
+   "name": "Lac Martin",
+   "c": "nature",
+   "why": "Une grande colonie d'oiseaux d'eau, visible depuis la route qui longe le lac.",
+   "dur": "1 à 2 h",
+   "when": "Lever ou coucher du soleil"
+  },
+  {
+   "name": "Usine Tabasco",
+   "c": "culture",
+   "why": "Toute la sauce vendue dans le monde a commencé sur cette île de sel.",
+   "dur": "2 h",
+   "when": "Matin"
+  },
+  {
+   "name": "Space Center Houston",
+   "c": "culture",
+   "why": "Une vraie fusée Saturn V, couchée dans un hangar de plus de 100 m.",
+   "dur": "demi-journée",
+   "when": "Lundi, à l'ouverture"
+  },
+  {
+   "name": "Menil et chapelle Rothko",
+   "c": "culture",
+   "why": "Quatorze grandes toiles sombres de Rothko et une collection surréaliste, sans foule.",
+   "dur": "1 h 30",
+   "when": "Dimanche après-midi"
+  },
+  {
+   "name": "Buffalo Bayou Park",
+   "c": "nature",
+   "why": "La meilleure vue sur les tours, sans quitter le centre.",
+   "dur": "1 h",
+   "when": "Fin de journée"
+  },
+  {
+   "name": "Galveston",
+   "c": "eau",
+   "why": "La plage la plus proche de Houston, et un centre victorien bien conservé.",
+   "dur": "demi-journée",
+   "when": "Lundi après-midi"
+  },
+  {
+   "name": "Match des Astros",
+   "c": "fun",
+   "why": "Un stade à toit fermé : l'ambiance du baseball sans la chaleur.",
+   "dur": "3 h",
+   "when": "Selon le calendrier"
+  }
+ ]
+}
